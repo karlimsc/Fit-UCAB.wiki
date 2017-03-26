@@ -33,4 +33,3 @@
 | 11| Módulo para la gestión de ofertas y paquetes                | Gilbert Gómez            | 11|
 | 11| Módulo para la gestión de ofertas y paquetes                | Marvian Montoya          | 11|
 | 11| Módulo para la gestión de ofertas y paquetes                | Jesús Rivero             | 11|
-| :-------:|:----------------------------------------------------:|:-----------------------:|:------------------:|
