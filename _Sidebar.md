@@ -13,6 +13,6 @@
    + [Restricciones](https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General)
 * [Requerimientos](https://github.com/karlimsc/Fit-UCAB/wiki/Requerimientos)
    + [Especificación de Estándar](https://github.com/karlimsc/Fit-UCAB/wiki/Requerimientos)
-   + [Requerimientos Funcionales]
+   + [Requerimientos Funcionales](https://github.com/karlimsc/Fit-UCAB/wiki/Requerimientos-Funcionales)
    + [Requerimientos No Funcionales]
 * [Casos de Uso][vistacasosdeusodas]
