@@ -1,6 +1,6 @@
 ## Índice
 ## Documento ERS
-* [Introducción][Fit-UCAB]
+* [Introducción][intro](https://github.com/karlimsc/Fit-UCAB/wiki/Fit-UCAB)
    + [Próposito] [proposito]
    + [Ámbito del Sistema][alcance]
    + [Definiciones, Acrónimos y Abreviaciones][definiciones]
