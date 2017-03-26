@@ -15,7 +15,7 @@ Este documento cumple con los propósitos que se plantean a continuación:
 El proyecto tendrá como nombre “**FIT-UCAB**”. La misión de esta aplicación móvil a ser desarrollada en Android es gestionar de manera personalizada el entrenamiento físico de sus usuarios.
 
 
-###Definiciones, Acrónimos y Abreviaciones
+### Definiciones, Acrónimos y Abreviaciones
 =====
 
 * **ERS**: Especificación de Requisitos de Software.
@@ -31,13 +31,13 @@ El proyecto tendrá como nombre “**FIT-UCAB**”. La misión de esta aplicaci�
 * **Gestión**: En este sistema específico se refiere a las operaciones CRUD, es decir, Agregar, Consultar, Modificar, Eliminar y, dependiendo del caso, Activar e Inactivar.
 
 
-###Referencias
+### Referencias
 ===
 
 * IEEE Recommended Practice for Software Requirements Specification. ANSI/IEEE 830, 1998.
 * Carlo magurno, C.M. (2017). FIT-UCAB PROYECTO DE DESARROLLO DE SOFTWARE 1617B SECCIÓN 2. Caracas
 
-###Resumen 
+### Resumen 
 ====
 
 Este documento se descompone en tres secciones. La presente sección es la introducción donde se brinda los aspectos generales del documento ERS. En la sección dos se proporciona una descripción general del sistema a las partes implicadas, con el fin de dar a conocer las funcionalidades, los datos asociados, factores, restricciones y dependencias que afectan el desarrollo. Por último, en la tercera sección, se definen detalladamente los requisitos que debe satisfacer el sistema.
