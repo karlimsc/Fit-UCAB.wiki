@@ -1,0 +1,64 @@
+###Perspectiva del Producto
+====
+
+**Fit-UCAB** es una aplicación móvil a ser desarrollada en Android que permitirá a sus usuarios el entrenamiento personalizado cuyo menú contará con distintos módulos en los que se podrán gestionar las distintas funciones de la aplicación para llevar a cabo el propósito de la misma. 
+
+
+###Funciones del Producto
+====
+
+•	Ingreso y gestión de registro de usuario (proceso de On-boarding)
+
+ Este módulo se encargará del ingreso a la aplicación Fit-UCAB y el registro del usuario en el cual se recolectará la información necesaria para su entrenamiento.
+
+•	Gestión del perfil del usuario y página principal
+
+ En este módulo se podrá 
+
+•	Gestión de amigos basado en la libreta de contactos del móvil que posea la aplicación y en usuarios de la aplicación según la cercanía
+
+ En este módulo se podrá 
+
+•	Gestión de la configuración y notificaciones. Unidades (kilómetros o millas), Radio de cercanía, Idioma(inglés o español)
+
+ En este módulo se podrá 
+
+•	Gestión de una actividad. Las actividades pueden ser de dos tipos: caminar o trotar y se pueden registrar manual o automáticamente
+
+ En este módulo se podrá 
+
+•	Gestión de entrenamiento personal. El entrenamiento puede ser compartido con amigos
+
+ En este módulo se podrá 
+
+•	Gestión para la planificación de actividades , la planificación también generará alarmas
+
+ En este módulo se podrá 
+
+•	Gestión de retos. Los retos pueden ser compartidos con amigos
+
+ En este módulo se podrá
+
+•	Gestión de gamificación. Este módulo se relaciona con el entrenamiento y los retos, se configura en el módulo de configuración.
+
+ En este módulo se podrá
+
+•	Gestión de la configuración y carga de hidratación. Este módulo generará alarmas de recordatorios
+
+ En este módulo se podrá
+
+•	Gestión para la carga de calorías consumidas diariamente
+
+ En este módulo se podrá
+
+
+###Características del Usuario
+====
+
+
+
+###Restricciones
+====
+
+El BackOffice y el FrontOffice, seran desarrollados bajo un entorno web.
+
