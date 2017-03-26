@@ -27,6 +27,9 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 |:-----------------:|:-----------------------:|:-----------------:|
 | FU_RF_04_01 | El sistema contará con la función de radio de cercanía, el cual nos muestra a usuarios de la aplicación que estén cerca, de igual modo regulando la distancia de búsqueda en el área |Alta|
 | FU_RF_04_02 | El sistema tendrá la opción de cambiar el idioma en la aplicación bien sea en inglés o español |Alta|
+| FU_RF_04_03 | El sistema contará con la preferencia de elegir las unidades bien sea en kilómetros o millas para las distintas actividades que exponga la aplicación |Alta|
+| FU_RF_04_04 | El sistema  tendrá  el campo de notificaciones el cual le proporcionará al usuario una asistencia sobre las distintas actividades incluidas en la aplicación |Alta|
+
 
 #### Módulo 5 
 
