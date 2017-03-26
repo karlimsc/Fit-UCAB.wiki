@@ -8,9 +8,9 @@
 | 2 |Módulo para la gestión de perfil del usuario y página inicial| David García             | 2 |
 | 2 |Módulo para la gestión de perfil del usuario y página inicial| Juan Mendez              | 2 |
 | 2 |Módulo para la gestión de perfil del usuario y página inicial| Mario Salazar            | 2 |
-| 3 |Módulo para la gestión de amigos                             | Raúl Goncalves           | 3 |
-| 3 |Módulo para la gestión de amigos                             | Andres Rubio             | 3 |
-| 3 |Módulo para la gestión de amigos                             | Raúl Tuozzo              | 3 |
+| 3 |Módulo para la gestión de amigos basado en  la libreta de contactos del móvil| Raúl Goncalves           | 3 |
+| 3 |Módulo para la gestión de amigos basado en  la libreta de contactos del móvil| Andres Rubio             | 3 |
+| 3 |Módulo para la gestión de amigos basado en  la libreta de contactos del móvil| Raúl Tuozzo              | 3 |
 | 4 |Módulo para la gestión de la configuración y notificaciones  | Daniel Da Silva          | 4 |
 | 4 |Módulo para la gestión de la configuración y notificaciones. | Anderson Gomez           | 4 |
 | 4 |Módulo para la gestión de la configuración y notificaciones  | Luis Martínez            | 4 |
