@@ -11,8 +11,8 @@
    + [Funciones del Producto](https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General)
    + [Características del Usuario](https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General)
    + [Restricciones](https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General)
-* [Requerimientos Funcionales][requerimientos]
-   + [Especificación de Estándar][estandar]
-   + [Requerimientos]
-* [Requerimientos No Funcionales][requerimientosnofuncionales]
+* [Requerimientos](https://github.com/karlimsc/Fit-UCAB/wiki/Requerimientos)
+   + [Especificación de Estándar](https://github.com/karlimsc/Fit-UCAB/wiki/Requerimientos)
+   + [Requerimientos Funcionales]
+   + [Requerimientos No Funcionales]
 * [Casos de Uso][vistacasosdeusodas]
