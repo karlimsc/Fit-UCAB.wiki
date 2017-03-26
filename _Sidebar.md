@@ -1,6 +1,6 @@
 ## Índice
 ## Documento ERS
-* [Introducción][Fit UCAB]
+* [Introducción][Fit-UCAB]
    + [Próposito] [proposito]
    + [Ámbito del Sistema][alcance]
    + [Definiciones, Acrónimos y Abreviaciones][definiciones]
