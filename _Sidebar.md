@@ -15,4 +15,4 @@
    + [Especificación de Estándar](https://github.com/karlimsc/Fit-UCAB/wiki/Requerimientos)
    + [Requerimientos Funcionales](https://github.com/karlimsc/Fit-UCAB/wiki/Requerimientos-Funcionales)
    + [Requerimientos No Funcionales](https://github.com/karlimsc/Fit-UCAB/wiki/Requerimientos-No-Funcionales)
-* [Casos de Uso][vistacasosdeusodas]
+* [Casos de Uso](https://github.com/karlimsc/Fit-UCAB/wiki/Casos-de-Uso)
