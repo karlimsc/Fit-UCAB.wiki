@@ -25,8 +25,8 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
-| FU_RF_04_01 | El sistema contará con la función de radio de cercanía, el cual nos muestra a usuarios de la aplicación que estén cerca, de igual modo regulando la distancia de búsqueda en el área.
-  |Alta|
+| FU_RF_04_01 | El sistema contará con la función de radio de cercanía, el cual nos muestra a usuarios de la aplicación que estén cerca, de igual modo regulando la distancia de búsqueda en el área |Alta|
+| FU_RF_04_02 | El sistema tendrá la opción de cambiar el idioma en la aplicación bien sea en inglés o español |Alta|
 
 #### Módulo 5 
 
