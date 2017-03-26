@@ -30,6 +30,6 @@
 | 10|Módulo para la gestión de configuación y carga de hidratación| José Dos Ramos           | 10| 
 | 10|Módulo para la gestión de configuación y carga de hidratación| Francisco Gonzalez       | 10|  
 | 10|Módulo para la gestión de configuación y carga de hidratación| Charbel Nachar           | 10| 
-| 11| Módulo para la gestión de ofertas y paquetes                | Gilbert Gómez            | 11|
-| 11| Módulo para la gestión de ofertas y paquetes                | Marvian Montoya          | 11|
-| 11| Módulo para la gestión de ofertas y paquetes                | Jesús Rivero             | 11|
+| 11| Módulo para la carga de las calorías consumidas diariamente | Gilbert Gómez            | 11|
+| 11| Módulo para la carga de las calorías consumidas diariamente | Marvian Montoya          | 11|
+| 11| Módulo para la carga de las calorías consumidas diariamente | Jesús Rivero             | 11|
