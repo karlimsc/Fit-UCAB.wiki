@@ -6,14 +6,13 @@
    + [Definiciones, Acrónimos y Abreviaciones](https://github.com/karlimsc/Fit-UCAB/wiki/Fit-UCAB)
    + [Referencias](https://github.com/karlimsc/Fit-UCAB/wiki/Fit-UCAB)
    + [Resumen](https://github.com/karlimsc/Fit-UCAB/wiki/Fit-UCAB)
-* [Descripción General][descripcion]
-   + [Perspectiva del Producto][perspectiva]
-   + [Funciones del Producto][funciones]
-   + [Características del Usuario][caracteristicas]
-   + [Restricciones][restricciones]
+* [Descripción General]https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General
+   + [Perspectiva del Producto]https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General
+   + [Funciones del Producto]https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General
+   + [Características del Usuario]https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General
+   + [Restricciones]https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General
 * [Requerimientos Funcionales][requerimientos]
    + [Especificación de Estándar][estandar]
-   + [BackOffice][back]
-   + [FrontOffice][front]
+   + [Requerimientos]
 * [Requerimientos No Funcionales][requerimientosnofuncionales]
 * [Casos de Uso][vistacasosdeusodas]
