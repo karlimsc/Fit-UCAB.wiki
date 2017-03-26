@@ -6,11 +6,11 @@
    + [Definiciones, Acrónimos y Abreviaciones](https://github.com/karlimsc/Fit-UCAB/wiki/Fit-UCAB)
    + [Referencias](https://github.com/karlimsc/Fit-UCAB/wiki/Fit-UCAB)
    + [Resumen](https://github.com/karlimsc/Fit-UCAB/wiki/Fit-UCAB)
-* [Descripción General]https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General
-   + [Perspectiva del Producto]https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General
-   + [Funciones del Producto]https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General
-   + [Características del Usuario]https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General
-   + [Restricciones]https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General
+* [Descripción General](https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General)
+   + [Perspectiva del Producto](https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General)
+   + [Funciones del Producto](https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General)
+   + [Características del Usuario](https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General)
+   + [Restricciones](https://github.com/karlimsc/Fit-UCAB/wiki/Descripci%C3%B3n-General)
 * [Requerimientos Funcionales][requerimientos]
    + [Especificación de Estándar][estandar]
    + [Requerimientos]
