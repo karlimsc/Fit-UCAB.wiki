@@ -9,7 +9,7 @@
 
 •	Ingreso y gestión de registro de usuario (proceso de On-boarding)
 
- Este módulo se encargará del ingreso a la aplicación Fit-UCAB y el registro del usuario en el cual se recolectará la información necesaria para su entrenamiento.
+ Este módulo se encargará del ingreso a la aplicación Fit-UCAB y el registro del usuario en el cual se recolectará la información necesaria para su entrenamiento físico personalizado.
 
 •	Gestión del perfil del usuario y página principal
 
@@ -55,10 +55,11 @@
 ###Características del Usuario
 ====
 
+ Los usuarios de la aplicación Fit-UCAB serán todos aquellos estudiantes de la universidad católica Andrés Bello con dispositivos móviles cuyo sistema operativo sea Android.
 
 
 ###Restricciones
 ====
 
-El BackOffice y el FrontOffice, seran desarrollados bajo un entorno web.
+ La aplicación Fit-UCAB solo podrá ser usada por aquellos estudiantes que posean dispositivos móviles con sistema operativo Android. 
 
