@@ -6,8 +6,9 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 | Identificador |      Requerimiento      |     Prioridad     |
 |:-------------:|:-----------------------:|:-----------------:|
-| FU_RF_01_01 | El sistema deberá permitir el ingreso de la aplicación a través de un botón para el inicio |Alta|
-| FU_RF_01_02 | El sistema deberá permitir el registro del usuario |Alta|
+| FU_RF_01_01 | El sistema deberá permitir el registro del usuario |Alta|
+| FU_RF_01_02 | El sistema deberá permitir el login del usuario |Media|
+| FU_RF_01_03 | El sistema deberá recuperar la contraseña del usuario |Baja|
 
 #### Módulo 2   
 
