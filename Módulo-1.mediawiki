@@ -34,9 +34,10 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# 1-A. El Usuario no llena todos los datos en en.
+# 
 |-
 !colspan="2"|Planificación
+Fecha y prioridad
 |-
 |colspan="2"|
 |}
