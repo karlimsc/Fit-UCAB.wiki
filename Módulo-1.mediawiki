@@ -1,22 +1,21 @@
 ==Módulo 1==
-=== Módulo de ingreso, seguridad y landing page===
-Este módulo se encarga del del ingreso al BackOffice del sistema, asi como de su
-seguridad mediante técnicas de encriptamiento y un servicio de login.
+=== Módulo de ingreso y registro de usuario (proceso on-boarding)===
 
 {|
 !Caso de Uso
-|RES_CU_BO_01_1 (Iniciar sesión)
+|FU_CU_01_1 (Registro del usuario)
 |-
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
 # Conexión de Red.
+# Instalar la aplicación.
 |-
 !Condición Final del Éxito
-|Ingreso del Usuario al Sistema.
+|Usuario registrado en la aplicación.
 |-
 !Condición Final de Fallo
-|El usuario no logre ingresar al sistema.
+|El usuario no logre realizar su registro en la aplicación.
 |-
 !Actor Primario
 |*Usuario.
