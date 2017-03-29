@@ -37,7 +37,7 @@
 # 
 |-
 !colspan="2"|Planificación
-Fecha y prioridad
 |-
+Fecha y prioridad
 |colspan="2"|
 |}
