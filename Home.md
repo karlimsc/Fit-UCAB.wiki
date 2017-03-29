@@ -2,7 +2,7 @@
 
 | N° Módulo|       Módulo                                         |       Integrante        |     N° de Grupo    |
 | :-------:|:----------------------------------------------------:|:-----------------------:|:------------------:|
-| 1 |Módulo de ingreso y gestión de registro de usuario           | Bárbara Aristeigueta     | 1 | 
+| 1 |Módulo de ingreso y gestión de registro de usuario           | Bárbara Fernández     | 1 | 
 | 1 |Módulo de ingreso y gestión de registro de usuario           | Daniel Rivetti           | 1 | 
 | 1 |Módulo de ingreso y gestión de registro de usuario           | Karliana Suárez          | 1 | 
 | 2 |Módulo para la gestión de perfil del usuario y página inicial| David García             | 2 |
