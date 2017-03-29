@@ -1,10 +1,10 @@
-###Perspectiva del Producto
+### Perspectiva del Producto
 ====
 
 **Fit-UCAB** es una aplicación móvil a ser desarrollada en Android que permitirá a sus usuarios el entrenamiento personalizado cuyo menú contará con distintos módulos en los que se podrán gestionar las distintas funciones de la aplicación para llevar a cabo el propósito de la misma. 
 
 
-###Funciones del Producto
+### Funciones del Producto
 ====
 
 •	Ingreso y gestión de registro de usuario (proceso de On-boarding)
@@ -52,14 +52,14 @@
  En este módulo se podrá
 
 
-###Características del Usuario
+### Características del Usuario
 ====
 
- Los usuarios de la aplicación Fit-UCAB serán todos aquellos estudiantes de la universidad católica Andrés Bello con dispositivos móviles cuyo sistema operativo sea Android.
+ Los usuarios de la aplicación Fit-UCAB serán todos aquellas personas que posean dispositivos móviles con sistema operativo Android y que deseen mejorar su salud a través del entrenamiento físico.
 
 
-###Restricciones
+### Restricciones
 ====
 
- La aplicación Fit-UCAB solo podrá ser usada por aquellos estudiantes que posean dispositivos móviles con sistema operativo Android. 
+ La aplicación Fit-UCAB solo podrá ser usada por aquellas personas que posean dispositivos móviles con sistema operativo Android. 
 
