@@ -21,18 +21,22 @@
 |*Usuario.
 |-
 !Disparador
-|Introduce su “Usuario” y “Contraseña” y luego selecciona la opción “Aceptar”.
+|El usuario presiona la opción "únete" en la primera vista de la aplicación.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El usuario introduce su Usuario y Contraseña y luego selecciona la opción Aceptar.
-# El sistema despliega el Dashboard inicial desde donde se accede a los distintos módulos. El CU termina.
+# La aplicación le muestra un formulario.
+# El usuario llena todos los campos con sus datos
+# El usuario confirma su registro
+# El usuario ingresa a la página principal de la aplicación
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# 1-A. El Usuario o el Password introducido es incorrecto.
-# 1-A1. El sistema muestra un mensaje informativo “Usuario o Contraseña Incorrecta”.
+# 1-A. El Usuario no llena todos los datos en en.
 |-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
 |}
