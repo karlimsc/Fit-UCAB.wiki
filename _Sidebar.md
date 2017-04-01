@@ -27,7 +27,7 @@
     + [Módulo 9]()
     + [Módulo 10]()
     + [Módulo 11]()
-* [Diagramas de Casos de Uso]
+* [Diagramas de Casos de Uso](https://github.com/karlimsc/Fit-UCAB/wiki/Diagramas-de-Casos-de-Usos)
     + [Módulo 1]()
     + [Módulo 2]()
     + [Módulo 3]()
