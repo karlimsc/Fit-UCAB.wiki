@@ -42,3 +42,49 @@
 #Fecha y prioridad
 
 |}
+
+{|
+!Caso de Uso
+|FU_CU_01_2 (Iniciar sesión)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+|-
+!Condición Final del Éxito
+| Ingreso del Usuario al Sistema
+|-
+!Condición Final de Fallo
+| El usuario no logre ingresar al sistema.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+| El usuario selecciona la opción “Iniciar Sesión”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El Usuario ingresa a la aplicación.
+# El usuario selecciona la opción “Iniciar Sesión”.
+# El sistema muestra la pantalla de inicio de sesión.
+# El usuario introduce su Usuario y Contraseña y luego selecciona la opción Aceptar.
+# El sistema despliega la pantalla de inicio de la aplicación, donde accede a los distintos módulos del sistema.
+#El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción, regresar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad Alta
+#Fecha : 
+
+|}
+
