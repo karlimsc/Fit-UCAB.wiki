@@ -12,34 +12,39 @@
 # Instalar la aplicación.
 |-
 !Condición Final del Éxito
-|Usuario registrado en la aplicación.
+|Usuario se registra exitosamente.
 |-
 !Condición Final de Fallo
-|El usuario no logre realizar su registro en la aplicación.
+|El usuario no logre realizar el registro del usuario.
 |-
 !Actor Primario
 |*Usuario.
 |-
 !Disparador
-|El usuario presiona la opción "únete" en la primera vista de la aplicación.
+|El usuario selecciona la opción “Únete”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# La aplicación le muestra un formulario.
-# El usuario llena todos los campos con sus datos
-# El usuario confirma su registro
-# El usuario ingresa a la página principal de la aplicación
+# El Usuario ingresa a la aplicación”.
+ # El sistema despliega la página principal.
+ # El usuario selecciona la opción de “Únete”.
+# El sistema despliega la ventana de registro.
+# El usuario llena los campos necesarios para el registro.
+# El sistema muestra un mensaje de registro completado.
+# El usuario finaliza el registro.
+# Fin del caso de uso.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# 
+# El usuario selecciona la opción regresar.
 |-
 !colspan="2"|Planificación
 |-
 |colspan="2"|
-#Fecha y prioridad
+#Prioridad: Alta
+#Fecha: 
 
 |}
 
