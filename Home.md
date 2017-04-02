@@ -17,7 +17,7 @@
 | 5 |Módulo para la gestión de una actividad                      | Jessica Elberg           | 5 |
 | 5 |Módulo para la gestión de una actividad                      | Karolyn Mendez           | 5 |
 | 5 |Módulo para la gestión de una actividad                      | Estefanía Pérez          | 5 |
-| 6 |Módulo para la gestión de entrenamiento personal             | Dayana Colmenarez        | 6 |
+| 6 |Módulo para la gestión de entrenamiento personal             | Dayana Colmenares        | 6 |
 | 6 |Módulo para la gestión de entrenamiento personal             | Pedro Fernández          | 6 |
 | 6 |Módulo para la gestión de entrenamiento personal             | Luis Machado             | 6 |
 | 7 |Módulo para la gestión de planificación de actividades       | Miguelangel Medina       | 7 |
