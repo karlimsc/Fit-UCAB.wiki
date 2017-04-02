@@ -93,3 +93,50 @@
 
 |}
 
+{|
+!Caso de Uso
+|FU_CU_01_3 (Recuperar Contraseña)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Tener un usuario creado.
+|-
+!Condición Final del Éxito
+|El usuario recupera su contraseña.
+|-
+!Condición Final de Fallo
+|El usuario no recupera su contraseña.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona la opción de “Olvidó su contraseña”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario ingresa a la aplicación.
+#El sistema despliega la página principal.
+#El usuario selecciona la opción de recuperar contraseña.
+#El sistema solicita los datos necesarios para recuperar contraseña.
+#El usuario llena los datos necesarios para recuperar la contrata.
+#El sistema manda un correo con la contraseña recuperada.
+#Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Media
+#Fecha: 
+
+|}
+
