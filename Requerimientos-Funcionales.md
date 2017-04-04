@@ -55,9 +55,9 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
 | FU_RF_08_01 | El sistema permitirá al usuario crear retos personalizados para ser realizados de manera individual o por un grupo de amigos seleccionados por el usuario |Alta|
-| FU_RF_08_02 | El sistema permitirá al usuario creador del reto eliminar el mismo si y solo si nadie ha iniciado las actividades |Alta|
-| FU_RF_08_03 | El sistema listará todos los retos disponibles, los cuales pueden estar en curso o no, con información de interés al respecto |Alta|
-| FU_RF_08_04 | El sistema mostrará información del torneo como reglas, posiciones y cuenta atrás en el que acaba el reto |Alta|
+| FU_RF_08_02 | El sistema permitirá al usuario creador del reto eliminar el mismo si y solo si nadie ha iniciado las actividades |Medio|
+| FU_RF_08_03 | El sistema listará todos los retos disponibles, los cuales pueden estar en curso o no, con información de interés al respecto |Bajo|
+| FU_RF_08_04 | El sistema mostrará información del torneo como reglas, posiciones y cuenta atrás en el que acaba el reto |Bajo|
 
 
 #### Módulo 9 
