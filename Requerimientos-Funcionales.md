@@ -58,6 +58,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | FU_RF_08_02 | El sistema permitirá al usuario creador del reto eliminar el mismo si y solo si nadie ha iniciado las actividades |Medio|
 | FU_RF_08_03 | El sistema listará todos los retos disponibles, los cuales pueden estar en curso o no, con información de interés al respecto |Bajo|
 | FU_RF_08_04 | El sistema mostrará información del torneo como reglas, posiciones y cuenta atrás en el que acaba el reto |Bajo|
+| FU_RF_08_05 | El sistema Permitirá al usuario filtrar los retos por "Creados Recientemente", "Creados por mi" y "Apunto de finalizar" |Bajo|
 
 
 #### Módulo 9 
