@@ -52,3 +52,56 @@
 #Fecha: 
 
 |}
+
+{|
+!Caso de Uso
+|FU_CU_08_2 (Eliminar Reto)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión
+# Reto en curso 
+|-
+!Condición Final del Éxito
+|Usuario elimina un reto en curso exitosamente.
+|-
+!Condición Final de Fallo
+|El usuario no logra realizar la eliminación del reto.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona la opción “Eliminar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Usuario ingresa a la aplicación”.
+#El sistema despliega la página principal.
+#El Usuario inicia sesión.
+#El sistema despliega el perfil del usuario.
+#El usuario selecciona la opción de “Mis retos”.
+#El sistema despliega la ventana de "Mis retos".
+#El usuario selecciona un reto en curso".
+#El sistema despliega la información del reto seleccionado.
+#El usuario selecciona la opción de "Eliminar".
+#El sistema muestra un mensaje de eliminación de reto realizado exitosa mente.
+#El usuario finaliza la eliminación de un reto.
+#Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Media
+#Fecha: 
+
+|}
