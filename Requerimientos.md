@@ -30,7 +30,7 @@ Para identificar los requerimientos no funcionales es el siguiente: **FU_RNF_NM_
 
 ## Casos de Uso:
 
-El formato para identificar los casos de usos  es el siguiente: **CU_FU_NM_NCU**
+El formato para identificar los casos de usos  es el siguiente: **FU_CU_NM_NCU**
 
 **CU:** Caso de uso
 
