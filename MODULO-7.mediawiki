@@ -1,9 +1,9 @@
-==Módulo 8==
+==Módulo 7==
 === Módulo de gestión de retos, Los retos pueden ser compartidos con amigos===
 
 {|
 !Caso de Uso
-|FU_CU_08_1 (Creación de reto)
+|FU_CU_07_1 (Creación de reto)
 |-
 !colspan="2"|Precondiciones
 |-
