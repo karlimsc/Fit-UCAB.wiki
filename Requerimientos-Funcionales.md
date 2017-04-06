@@ -65,7 +65,10 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
-| FU_RF_09_01 | El sistema deberá  |Alta|
+| FU_RF_09_01 | El sistema deberá mostrar todos los retos que hayan sido completados  |Alta|
+| FU_RF_09_02 | El sistema deberá mostrar que retos estan en proceso y como van actualmente.  |Alta|
+| FU_RF_09_03 | El sistema deberá mostrar todos los retos de los amigos que tengan agregados  |Alta|
+| FU_RF_09_04 | El sistema deberá mostrara un perfil del usuario con el nivel y cantidad de puntos acumulados  |Alta|
 
 #### Módulo 10 
 
