@@ -1,4 +1,4 @@
-==Módulo 8==
+==Módulo 9==
 === Modulo para la gestión de gamification, . Este módulo se relaciona con el entrenamiento y los retos y se configura a través del módulo de configuración ===
 
 {|
