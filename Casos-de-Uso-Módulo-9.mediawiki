@@ -13,7 +13,10 @@
 # Iniciar Sesión 
 |-
 !Condición Final del Éxito
-|El sistema desplegara una pantalla con la información básica del usuario, además de mostrar información sobre el nivel, |puntaje del usuario y estadísticas referentes a la gamificación de la aplicación.  
+|El sistema desplegara una pantalla con la información 
+|básica del usuario, además de mostrar información sobre 
+|el nivel, puntaje del usuario y estadísticas referentes 
+|a la gamificación de la aplicación.  
 |-
 !Condición Final de Fallo
 |No se pudo cargar la información del perfil del usuario.
@@ -27,8 +30,8 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-|#1.	El usuario selecciona la opción “Perfil” en el menú lateral.
-|#2.	El sistema despliega la pantalla de “Perfil” del cliente.
+|#El usuario selecciona la opción “Perfil” en el menú lateral.
+|#El sistema despliega la pantalla de “Perfil” del cliente.
 |-
 !colspan="2"|Extensiones
 |-
@@ -71,8 +74,8 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1.	El cliente selecciona la opción “Ver logros” en el página de “Perfil” del usuario.
-#2.	El sistema despliega la lista de los logros asociada al usuario.
+#El cliente selecciona la opción “Ver logros” en el página de “Perfil” del usuario.
+#El sistema despliega la lista de los logros asociada al usuario.
 |-
 !colspan="2"|Extensiones
 |-
@@ -99,8 +102,8 @@
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#1.	El usuario tiene que haber iniciado sesión.
-#2.	El usuario tiene que haber seleccionado un logro.  
+#El usuario tiene que haber iniciado sesión.
+#El usuario tiene que haber seleccionado un logro.  
 |-
 !Condición Final del Éxito
 |El sistema despliega una pantalla con información detallada del logro, donde se encontrará información como fecha de |inicio y fin de logro, puntaje asociado al logro y nivel del mismo. También se mostrara una lista con los amigos que |también completaron el mismo logro y, si aplica, se mostrara los usuarios que compitieron en el logro.
@@ -117,8 +120,8 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1.	El usuario selecciona un logro en la paina de lista de logros.
-#2.	El sistema despliega información detallada del logro seleccionado.
+#El usuario selecciona un logro en la paina de lista de logros.
+#El sistema despliega información detallada del logro seleccionado.
 |-
 !colspan="2"|Extensiones
 |-
