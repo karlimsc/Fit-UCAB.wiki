@@ -60,7 +60,7 @@ a la gamificación de la aplicación.
 # Reto en curso 
 |-
 !Condición Final del Éxito
-|El sistema despliega una lista con todos los logros que ha obtenido y los que están actualmente en proceso, con |información sobre el puntaje individual del logro y nivel asociado a cada uno. 
+|El sistema despliega una lista con todos los logros que ha obtenido y los que están actualmente en proceso, con información sobre el puntaje individual del logro y nivel asociado a cada uno. 
 |-
 !Condición Final de Fallo
 |No se pudo realizar la carga de la información relacionada a los logros.
@@ -106,7 +106,7 @@ a la gamificación de la aplicación.
 #El usuario tiene que haber seleccionado un logro.  
 |-
 !Condición Final del Éxito
-|El sistema despliega una pantalla con información detallada del logro, donde se encontrará información como fecha de |inicio y fin de logro, puntaje asociado al logro y nivel del mismo. También se mostrara una lista con los amigos que |también completaron el mismo logro y, si aplica, se mostrara los usuarios que compitieron en el logro.
+|El sistema despliega una pantalla con información detallada del logro, donde se encontrará información como fecha de inicio y fin de logro, puntaje asociado al logro y nivel del mismo. También se mostrara una lista con los amigos que también completaron el mismo logro y, si aplica, se mostrara los usuarios que compitieron en el logro.
 |-
 !Condición Final de Fallo
 |No se pudo cargar la información del logro.
