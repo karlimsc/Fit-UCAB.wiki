@@ -1,7 +1,7 @@
 # Casos de Uso
 
 * [Módulo 1](https://github.com/karlimsc/Fit-UCAB/wiki/M%C3%B3dulo-1)
-* [Módulo 2]
+* [Módulo 2](https://github.com/karlimsc/Fit-UCAB/wiki/Modulo-2)
 * [Módulo 3]
 * [Módulo 4]
 * [Módulo 5]
