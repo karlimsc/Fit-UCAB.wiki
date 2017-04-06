@@ -3,7 +3,7 @@
 
 {|
 !Caso de Uso
-|FU_CU_08_1 (Mostrar Perfil)
+|FU_CU_09_1 (Mostrar Perfil)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -49,7 +49,7 @@ a la gamificación de la aplicación.
 
 {|
 !Caso de Uso
-|FU_CU_08_2 (Listar Logros)
+|FU_CU_09_2 (Listar Logros)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -97,7 +97,7 @@ a la gamificación de la aplicación.
 
 {|
 !Caso de Uso
-|FU_CU_08_3 (Detallar Logro)
+|FU_CU_09_3 (Detallar Logro)
 |-
 !colspan="2"|Precondiciones
 |-
