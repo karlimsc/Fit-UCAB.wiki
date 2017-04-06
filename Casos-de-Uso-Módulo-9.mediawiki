@@ -14,9 +14,9 @@
 |-
 !Condición Final del Éxito
 |El sistema desplegara una pantalla con la información 
-|básica del usuario, además de mostrar información sobre 
-|el nivel, puntaje del usuario y estadísticas referentes 
-|a la gamificación de la aplicación.  
+básica del usuario, además de mostrar información sobre 
+el nivel, puntaje del usuario y estadísticas referentes 
+a la gamificación de la aplicación.  
 |-
 !Condición Final de Fallo
 |No se pudo cargar la información del perfil del usuario.
