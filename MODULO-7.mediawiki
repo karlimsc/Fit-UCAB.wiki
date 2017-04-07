@@ -1,9 +1,9 @@
 ==Módulo 7==
-=== Módulo de gestión de retos, Los retos pueden ser compartidos con amigos===
+=== Módulo para la planificación de Actividades y generar alarmas===
 
 {|
 !Caso de Uso
-|FU_CU_07_1 (Creación de reto)
+|FU_CU_07_1 (Planificar Horario)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -11,18 +11,19 @@
 # Conexión de Red.
 # Instalar la aplicación.
 # Iniciar Sesión 
+# Tener sesión iniciada
 |-
 !Condición Final del Éxito
-|Usuario se registra un reto personalizado exitosa mente.
+|Ventana mostrando tres pestañas (tabs) con opciones para la gestión de la planificación de Actividades y Entrenamiento
 |-
 !Condición Final de Fallo
-|El usuario no logra realizar el registro de un reto personalizado.
+|No se muestra ningún tipo de planificación
 |-
 !Actor Primario
 |*Usuario.
 |-
 !Disparador
-|El usuario selecciona la opción “Agregar”.
+|El usuario selecciona la opción “Planificar Horario”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -31,14 +32,10 @@
 #El sistema despliega la página principal.
 #El Usuario inicia sesión.
 #El sistema despliega el perfil del usuario.
-#El usuario selecciona la opción de “Mis retos”.
-#El sistema despliega la ventana de "Mis retos".
-#El usuario selecciona el botón "Agregar".
-#El usuario elije la actividad involucrada y reglas del reto personalizado.
-#El usuario elije si quiere un reto individual o compartido por un grupo de amigos.
-#El sistema muestra un mensaje de registro de reto personalizado completado.
-#El usuario finaliza el registro de reto personalizado.
-#Fin del caso de uso.
+#El usuario selecciona la opción de “Planificar Horario”.
+#El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
+#El usuario selecciona el botón "+" para gestionar un tipo de planificación.
+#El usuario selecciona una fecha en especifico para ver en detalle el tipo de evento
 |-
 !colspan="2"|Extensiones
 |-
@@ -49,6 +46,6 @@
 |-
 |colspan="2"|
 #Prioridad: Alta
-#Fecha: 
+#Fecha: 02-05-17
 
 |}
