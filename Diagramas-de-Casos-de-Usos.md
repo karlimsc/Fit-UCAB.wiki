@@ -6,7 +6,7 @@
 * [Módulo 4]
 * [Módulo 5]
 * [Módulo 6]
-* [Módulo 7]
+* [Módulo 7](https://github.com/karlimsc/Fit-UCAB/wiki/Diagrama-de-CU-M%C3%B3dulo-7)
 * [Módulo 8]
 * [Módulo 9]
 * [Módulo 10]
