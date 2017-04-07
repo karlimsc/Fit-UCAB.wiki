@@ -48,8 +48,9 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
-| FU_RF_07_01 | El sistema deberá  |Alta|
-
+| FU_RF_07_01 | El sistema deberá gestionar la planificacion al usuario de sus actividades y entrenamientos |Alta|
+| FU_RF_07_02 | El sistema deberá notificar al usuario el proximo eventos a relaizar en un determinado tiempo, 5 minutos por defecto |Alta|
+| FU_RF_07_03 | El sistema permite al usuario configurar el tiempo de notificaciones |Alta|
 #### Módulo 8 
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
