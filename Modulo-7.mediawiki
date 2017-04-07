@@ -48,3 +48,435 @@
 #Fecha: 02-05-17
 
 |}
+{|
+!Caso de Uso
+|FU_CU_07_2 (Crear Planificación Actividad)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión 
+# Tener sesión iniciada
+|-
+!Condición Final del Éxito
+|null
+|-
+!Condición Final de Fallo
+|null
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|null.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Usuario ingresa a la aplicación”.
+#El sistema despliega la página principal.
+#El Usuario inicia sesión.
+#El sistema despliega el perfil del usuario.
+#null.
+#null.
+#null.
+#null.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar a Planificación de horario.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 06-05-17
+
+|}
+{|
+!Caso de Uso
+|FU_CU_07_3 (Modificar Planificación Actividad)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión 
+# Tener sesión iniciada
+|-
+!Condición Final del Éxito
+|null
+|-
+!Condición Final de Fallo
+|null
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|null.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Usuario ingresa a la aplicación”.
+#El sistema despliega la página principal.
+#El Usuario inicia sesión.
+#El sistema despliega el perfil del usuario.
+#null.
+#null
+#null
+#null
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar a Planificación de horario.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 14-05-17
+
+|}
+{|
+!Caso de Uso
+|FU_CU_07_4 (Consultar Planificación Actividad)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión 
+# Tener sesión iniciada
+|-
+!Condición Final del Éxito
+|null
+|-
+!Condición Final de Fallo
+|null
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|null.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Usuario ingresa a la aplicación”.
+#El sistema despliega la página principal.
+#El Usuario inicia sesión.
+#El sistema despliega el perfil del usuario.
+#El usuario selecciona la opción de “Planificar Horario”.
+#El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
+#null.
+#null
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar a Planificación de horario..
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 17-05-17
+
+|}
+{|
+!Caso de Uso
+|FU_CU_07_5 (Eliminar Planificación Actividad)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión 
+# Tener sesión iniciada
+|-
+!Condición Final del Éxito
+|null
+|-
+!Condición Final de Fallo
+|null
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|null.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Usuario ingresa a la aplicación”.
+#El sistema despliega la página principal.
+#El Usuario inicia sesión.
+#El sistema despliega el perfil del usuario.
+#El usuario selecciona la opción de “Planificar Horario”.
+#El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
+#null.
+#nullo.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar a Planificación de horario..
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 19-05-17
+
+|}
+{|
+!Caso de Uso
+|FU_CU_07_6 (Crear Planificación Entrenamiento)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión 
+# Tener sesión iniciada
+|-
+!Condición Final del Éxito
+|null
+|-
+!Condición Final de Fallo
+|null
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|null
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Usuario ingresa a la aplicación”.
+#El sistema despliega la página principal.
+#El Usuario inicia sesión.
+#El sistema despliega el perfil del usuario.
+#El usuario selecciona la opción de “Planificar Horario”.
+#El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
+#null.
+#null.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar a Planificación de horario..
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 21-05-17
+
+|}
+{|
+!Caso de Uso
+|FU_CU_07_7 (Modificar Planificación Entrenamiento)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión 
+# Tener sesión iniciada
+|-
+!Condición Final del Éxito
+|null
+|-
+!Condición Final de Fallo
+|null
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|null
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Usuario ingresa a la aplicación”.
+#El sistema despliega la página principal.
+#El Usuario inicia sesión.
+#El sistema despliega el perfil del usuario.
+#El usuario selecciona la opción de “Planificar Horario”.
+#El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
+#null
+#null
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar a Planificación de horario.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 25-05-17
+
+|}
+{|
+!Caso de Uso
+|FU_CU_07_8 (Consultar Planificación Entrenamiento)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión 
+# Tener sesión iniciada
+|-
+!Condición Final del Éxito
+|null
+|-
+!Condición Final de Fallo
+|null
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|null.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Usuario ingresa a la aplicación”.
+#El sistema despliega la página principal.
+#El Usuario inicia sesión.
+#El sistema despliega el perfil del usuario.
+#El usuario selecciona la opción de “Planificar Horario”.
+#El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
+#null
+#null
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar a Planificación de horario.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 27-05-17
+
+|}
+{|
+!Caso de Uso
+|FU_CU_07_9 (Eliminar Planificación Entrenamiento)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión 
+# Tener sesión iniciada
+|-
+!Condición Final del Éxito
+|null
+|-
+!Condición Final de Fallo
+|null
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|null
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Usuario ingresa a la aplicación”.
+#El sistema despliega la página principal.
+#El Usuario inicia sesión.
+#El sistema despliega el perfil del usuario.
+#El usuario selecciona la opción de “Planificar Horario”.
+#El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
+#null
+#null
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar a Planificación de horario.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 30-05-17
+
+|}
+{|
+!Caso de Uso
+|FU_CU_07_1 (Enviar Notificacion)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión 
+# Tener sesión iniciada
+|-
+!Condición Final del Éxito
+|null
+|-
+!Condición Final de Fallo
+|null
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|null
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Usuario ingresa a la aplicación”.
+#El sistema despliega la página principal.
+#El Usuario inicia sesión.
+#El sistema despliega el perfil del usuario.
+#El usuario selecciona la opción de “Planificar Horario”.
+#El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
+#null
+#null
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar a Planificación de horario.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 02-06-17
+
+|}
