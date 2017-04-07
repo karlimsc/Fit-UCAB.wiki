@@ -11,7 +11,6 @@
 # Conexión de Red.
 # Instalar la aplicación.
 # Iniciar Sesión 
-# Tener sesión iniciada
 |-
 !Condición Final del Éxito
 |Ventana mostrando tres pestañas (tabs) con opciones para la gestión de la planificación de Actividades y Entrenamiento
