@@ -1,5 +1,5 @@
 ==Módulo 7==
-=== Módulo para la planificación de Actividades y generar alarmas===
+=== Módulo para la planificación de Actividades y generar alarmas (EN PRUEBAS)===
 
 {|
 !Caso de Uso
@@ -11,9 +11,10 @@
 # Conexión de Red.
 # Instalar la aplicación.
 # Iniciar Sesión 
+# Tener sesión iniciada
 |-
 !Condición Final del Éxito
-|Ventana mostrando tres pestañas (tabs) con opciones para la gestión de la planificación de Actividades y Entrenamiento
+|Ventana mostrando tres pestañas (tabs) con calendarios y opciones que permiten la gestión de la planificación de Actividades y Entrenamiento
 |-
 !Condición Final de Fallo
 |No se muestra ningún tipo de planificación
@@ -22,23 +23,24 @@
 |*Usuario.
 |-
 !Disparador
-|El usuario selecciona la opción “Planificar Horario”.
+|El usuario selecciona la opción “Planificar Horario” del menú principal.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Usuario ingresa a la aplicación”.
+#El Usuario ingresa a la aplicación.
 #El sistema despliega la página principal.
 #El Usuario inicia sesión.
 #El sistema despliega el perfil del usuario.
-#El usuario selecciona la opción de “Planificar Horario”.
-#El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
+#El usuario selecciona la opción de “Planificar Horario”del menú principal.
+#El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos) con su calendario correspondiente.
 #El usuario selecciona el botón "+" para gestionar un tipo de planificación.
-#El usuario selecciona una fecha en especifico para ver en detalle el tipo de evento
+#El usuario selecciona una fecha en especifico para ver en detalle el tipo de evento.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+#El sistema muestra en pantalla algún tipo de error.
 # El usuario selecciona la opción regresar.
 |-
 !colspan="2"|Planificación
@@ -48,6 +50,7 @@
 #Fecha: 02-05-17
 
 |}
+
 {|
 !Caso de Uso
 |FU_CU_07_2 (Crear Planificación Actividad)
@@ -58,35 +61,40 @@
 # Conexión de Red.
 # Instalar la aplicación.
 # Iniciar Sesión 
-# Tener sesión iniciada
 |-
 !Condición Final del Éxito
-|null
+|El sistema deberá mostrar ventana para crear una nueva actividad
 |-
 !Condición Final de Fallo
-|null
+|El sistema falla al crear una nueva actividad
 |-
 !Actor Primario
 |*Usuario.
 |-
 !Disparador
-|null.
+|Seleccionar la opción “+” y luego crear Actividad desde la ventana de Planificar horario.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Usuario ingresa a la aplicación”.
-#El sistema despliega la página principal.
-#El Usuario inicia sesión.
-#El sistema despliega el perfil del usuario.
-#null.
-#null.
-#null.
-#null.
+#El usuario selecciona el tipo de actividad.
+# El sistema muestra en una lista dos tipos de actividades (Trotar o caminar).
+#El usuario selección la frecuencia para realizar el tipo de actividad seleccionado.
+# El sistema muestra una lista con dos tipo de frecuencia para realizar la actividades (Un solo día ó en varios días).
+#El usuario selecciona la opción de frecuencia (Un solo día).
+#El sistema muestra las opciones de fecha de inicio, duración y el tiempo de inicio para realizar la actividad.
+#El usuario selecciona la opción de frecuencia (Varios días).
+#El sistema muestra una lista con los días a realizar la actividad, muestra los campos de fecha inicio, fecha fin, la duración y el tiempo de inicio para realizar la actividad.
+#El sistema registra una nueva actividad con éxito.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+#El sistema valida si la planificación de actividad interfiere con alguna planificación anteriormente creada.
+#El sistema notifica al usuario si hubo alguna  interferencia al crear la nueva actividad.
+#El sistema valida si el usuario coloca una fecha de inicio y una fecha final para realizar una actividad correctamente.
+#El sistema valida si se ingreso un tiempo correcto por parte del usuario.
+#El sistema valida si la actividad estaba creada anteriormente.
 # El usuario selecciona la opción regresar a Planificación de horario.
 |-
 !colspan="2"|Planificación
@@ -106,35 +114,37 @@
 # Conexión de Red.
 # Instalar la aplicación.
 # Iniciar Sesión 
-# Tener sesión iniciada
 |-
 !Condición Final del Éxito
-|null
+|El sistema muestra una ventana con detalles de la actividad para modificar un evento en especifico.
 |-
 !Condición Final de Fallo
-|null
+|El sistema falla al cargar la ventana de Modificar una actividad o no se actualiza una actividad.
 |-
 !Actor Primario
 |*Usuario.
 |-
 !Disparador
-|null.
+|El usuario selecciona un evento del calendario de Actividad, desde la ventana Planificar Horario y seleccionar el botón de modificar.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Usuario ingresa a la aplicación”.
-#El sistema despliega la página principal.
-#El Usuario inicia sesión.
-#El sistema despliega el perfil del usuario.
-#null.
-#null
-#null
-#null
+#El usuario selecciona opción de modificar Actividad, pero la actividad es de un solo día.
+#El sistema habilita los campo de Nombre, fecha, hora y duración de la actividad.
+#El usuario modifica los campo de  Nombre, fecha, hora de inicio y duración correctamente.
+#El usuario selecciona opción de modificar Actividad, pero la actividad es de varios días.
+#El sistema habilita los campo de Nombre, fecha inicial y fecha final, hora inicial, duración y días para realizar la actividad.
+#El sistema actualiza el calendario de Planificación Horario del tipo de actividad exitosamente.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+#El sistema valida si la planificación de actividad interfiere con alguna planificación anteriormente creada.
+#El sistema notifica al usuario si hubo alguna  interferencia al crear la nueva actividad.
+#El sistema valida si el usuario coloca una fecha de inicio y una fecha final para realizar una actividad correctamente.
+#El sistema valida si se ingreso un tiempo correcto por parte del usuario.
+#El sistema valida si la actividad estaba creada anteriormente.
 # El usuario selecciona la opción regresar a Planificación de horario.
 |-
 !colspan="2"|Planificación
@@ -153,20 +163,19 @@
 |colspan="2"|
 # Conexión de Red.
 # Instalar la aplicación.
-# Iniciar Sesión 
-# Tener sesión iniciada
+# Iniciar Sesión.
 |-
 !Condición Final del Éxito
-|null
+|El sistema muestra en el calendario de Planificación Horario, las actividades planificadas por el usuario.
 |-
 !Condición Final de Fallo
-|null
+|El sistema no muestra ningún tipo de Planificación de horario del tipo Actividad que haya realizado el usuario.
 |-
 !Actor Primario
 |*Usuario.
 |-
 !Disparador
-|null.
+|El usuario selecciona la opción “Planificar Horario” del menú principal, pestaña Actividad.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -175,15 +184,16 @@
 #El sistema despliega la página principal.
 #El Usuario inicia sesión.
 #El sistema despliega el perfil del usuario.
-#El usuario selecciona la opción de “Planificar Horario”.
+#El usuario selecciona la opción de “Planificar Horario”del menú principal.
 #El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
-#null.
-#null
+#El usuario selecciona la pestaña Actividad.
+#El sistema muestra un calendario de la planificación del usuario por actividad.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# El usuario selecciona la opción regresar a Planificación de horario..
+#El sistema muestra en pantalla algún tipo de error.
+# El usuario selecciona la opción regresar a Planificación de horario.
 |-
 !colspan="2"|Planificación
 |-
@@ -201,37 +211,39 @@
 |colspan="2"|
 # Conexión de Red.
 # Instalar la aplicación.
-# Iniciar Sesión 
-# Tener sesión iniciada
+# Iniciar Sesión
 |-
 !Condición Final del Éxito
-|null
+|El sistema elimina una planificación de actividad gestionado por el usuario
 |-
 !Condición Final de Fallo
-|null
+|El sistema no elimina la planificación de actividad seleccionada por el usuario.
 |-
 !Actor Primario
 |*Usuario.
 |-
 !Disparador
-|null.
+|El usuario selecciona un evento del calendario de Actividad desde la ventana Planificar Horario y seleccionar el botón de Eliminar
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Usuario ingresa a la aplicación”.
-#El sistema despliega la página principal.
-#El Usuario inicia sesión.
-#El sistema despliega el perfil del usuario.
-#El usuario selecciona la opción de “Planificar Horario”.
-#El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
-#null.
-#nullo.
+#El usuario selecciona opción de Eliminar Actividad, pero la actividad es de un solo día.
+#El sistema elimina la actividad seleccionada.
+#El usuario selecciona opción de Eliminar Actividad, pero la actividad es de varios días.
+#El sistema pregunta si el usuario desea eliminar la Actividad o eliminar algunos días para la realización de dicha Actividad.
+#El usuario selecciona la opción de Eliminar Actividad.
+#El sistema elimina todos los días de la planificación de la actividad.
+#El usuario selecciona  eliminar algunos días para la realización de Actividad.
+#El sistema muestra los días en los cuales se planifico la actividad.
+#El usuario selecciona los días que desea eliminar en la planificación.
+#El sistema elimina los días que el usuario selecciono en la planificación de la actividad.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# El usuario selecciona la opción regresar a Planificación de horario..
+#El sistema muestra en pantalla algún tipo de error.
+# El usuario selecciona la opción regresar a Planificación de horario.
 |-
 !colspan="2"|Planificación
 |-
@@ -249,36 +261,41 @@
 |colspan="2"|
 # Conexión de Red.
 # Instalar la aplicación.
-# Iniciar Sesión 
-# Tener sesión iniciada
+# Iniciar Sesión.
 |-
 !Condición Final del Éxito
-|null
+|El usuario crea una nueva planificación del tipo de entrenamiento.
 |-
 !Condición Final de Fallo
-|null
+|Sistema no registra la planificación de entrenamiento hecha por el usuario exitosamente.
 |-
 !Actor Primario
 |*Usuario.
 |-
 !Disparador
-|null
+|Seleccionar la opción “+” y luego crear Entrenamiento desde la ventana de Planificar horario.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Usuario ingresa a la aplicación”.
-#El sistema despliega la página principal.
-#El Usuario inicia sesión.
-#El sistema despliega el perfil del usuario.
-#El usuario selecciona la opción de “Planificar Horario”.
-#El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
-#null.
-#null.
+#El usuario elije un nivel de entrenamiento entre principiante e intermedio.
+#El sistema muestra en un campo la duración del entrenamiento (6 meses, 1 año, etc)
+#El sistema reconoce el nivel de entrenamiento y muestra en pantalla los tipos de ejercicios para el entrenamiento elegido.
+#El usuario elije nivel avanzado.
+#El sistema muestra dos campos para indicar la fecha de inicio y la fecha final de la rutina de entrenamiento.
+#El sistema muestra los entrenamientos del tipo avanzado.
+#El usuario elije los días en que va a realizar los entrenamientos, y los horarios en que puede hacer los ejercicios de dichos entrenamientos.
+#El sistema registra un entrenamiento exitosamente.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+#El sistema valida si la planificación del entrenamiento interfiere con alguna planificación anteriormente creada.
+#El sistema notifica al usuario si hubo alguna  interferencia al crear el nuevo entrenamiento
+#El sistema valida si el usuario coloca una fecha de inicio y una fecha final para realizar un entrenamiento correctamente.
+#El sistema valida si se ingreso un tiempo correcto por parte del usuario.
+#El sistema valida si el entrenamiento estaba creado anteriormente.
+#El sistema muestra en pantalla algún tipo de error..
 # El usuario selecciona la opción regresar a Planificación de horario..
 |-
 !colspan="2"|Planificación
@@ -298,35 +315,36 @@
 # Conexión de Red.
 # Instalar la aplicación.
 # Iniciar Sesión 
-# Tener sesión iniciada
 |-
 !Condición Final del Éxito
-|null
+|El sistema muestra una ventana con detalles del entrenamiento para modificarlo.
 |-
 !Condición Final de Fallo
-|null
+|El sistema no muestra ninguna venta o no se hace una actualización exitosa.
 |-
 !Actor Primario
 |*Usuario.
 |-
 !Disparador
-|null
+|El usuario selecciona un evento del calendario de Entrenamiento, desde la ventana Planificar Horario y seleccionar el botón de modificar.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Usuario ingresa a la aplicación”.
-#El sistema despliega la página principal.
-#El Usuario inicia sesión.
-#El sistema despliega el perfil del usuario.
-#El usuario selecciona la opción de “Planificar Horario”.
-#El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
-#null
-#null
+#El sistema muestra en pantalla una ventana con detalles del entrenamiento.
+#El usuario selecciona modificar.
+#El sistema habilita los campos de los días y horarios en los cuales se están realizando los entrenamientos.
+#El usuario puede agregar nuevos ejercicios a sus entrenamientos.
+#El usuario modifica los días y entrenamientos con éxito.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+#El sistema valida si la planificación de Entrenamiento interfiere con alguna planificación anteriormente creada.
+#El sistema notifica al usuario si hubo alguna  interferencia al modificar el nuevo entrenamiento.
+#El sistema valida si el usuario coloca una fecha de inicio y una fecha final para realizar un Entrenamiento correctamente.
+#El sistema valida si se ingreso un tiempo correcto por parte del usuario.
+#El sistema valida si el Entrenamiento estaba creada anteriormente.
 # El usuario selecciona la opción regresar a Planificación de horario.
 |-
 !colspan="2"|Planificación
@@ -346,19 +364,18 @@
 # Conexión de Red.
 # Instalar la aplicación.
 # Iniciar Sesión 
-# Tener sesión iniciada
 |-
 !Condición Final del Éxito
-|null
+|El sistema muestra en el calendario de Planificación Horario, los entrenamientos planificados por el usuario.
 |-
 !Condición Final de Fallo
-|null
+|El sistema no muestra ningún tipo de Planificación de horario del tipo Entrenamiento que haya realizado el usuario.
 |-
 !Actor Primario
 |*Usuario.
 |-
 !Disparador
-|null.
+|El usuario selecciona la opción “Planificar Horario” del menú principal, pestaña Entrenamiento
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -367,14 +384,15 @@
 #El sistema despliega la página principal.
 #El Usuario inicia sesión.
 #El sistema despliega el perfil del usuario.
-#El usuario selecciona la opción de “Planificar Horario”.
+#El usuario selecciona la opción de “Planificar Horario”del menú principal.
 #El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
-#null
-#null
+#El usuario selecciona la pestaña Entrenamiento
+#El sistema muestra un calendario de la planificación del usuario por Entrenamiento.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+#El sistema muestra en pantalla algún tipo de error.
 # El usuario selecciona la opción regresar a Planificación de horario.
 |-
 !colspan="2"|Planificación
@@ -397,32 +415,37 @@
 # Tener sesión iniciada
 |-
 !Condición Final del Éxito
-|null
+|El sistema elimina una planificación de Entrenamiento gestionado por el usuario
 |-
 !Condición Final de Fallo
-|null
+|El sistema no elimina la planificación de Entrenamiento seleccionada por el usuario.
 |-
 !Actor Primario
 |*Usuario.
 |-
 !Disparador
-|null
+|El usuario selecciona un evento del calendario de Entrenamiento desde la ventana Planificar Horario y seleccionar el botón de Eliminar
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Usuario ingresa a la aplicación”.
-#El sistema despliega la página principal.
-#El Usuario inicia sesión.
-#El sistema despliega el perfil del usuario.
-#El usuario selecciona la opción de “Planificar Horario”.
-#El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
-#null
-#null
+#El usuario selecciona opción de Eliminar Entrenamiento.
+#El sistema pregunta si el usuario desea eliminar el Entrenamiento, eliminar algunos días para la realización de dicho entrenamiento o eliminar ejercicio.
+#El usuario selecciona la opción de Eliminar Entrenamiento.
+#El sistema elimina todos los días de la planificación para el Entrenamiento.
+#El usuario selecciona  eliminar algunos días para la realización del Entrenamiento.
+#El sistema muestra los días en los cuales se planifico el entrenamiento.
+#El usuario selecciona los días que desea eliminar en la planificación.
+#El sistema elimina los días que el usuario selecciono en la planificación de la actividad.
+#El usuario desea eliminar ejercicios de algún entrenamiento.
+#El sistema muestra por orden de entrenamiento los ejercicios que el usuario realiza.
+#El usuario puede seccionar los ejercicios que no desea realizar
+#El sistema elimina los ejercicios del entrenamiento.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+#El sistema muestra en pantalla algún tipo de error.
 # El usuario selecciona la opción regresar a Planificación de horario.
 |-
 !colspan="2"|Planificación
@@ -430,11 +453,10 @@
 |colspan="2"|
 #Prioridad: Alta
 #Fecha: 30-05-17
-
 |}
 {|
 !Caso de Uso
-|FU_CU_07_1 (Enviar Notificacion)
+|FU_CU_07_10 (Enviar Notificación)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -442,35 +464,31 @@
 # Conexión de Red.
 # Instalar la aplicación.
 # Iniciar Sesión 
-# Tener sesión iniciada
 |-
 !Condición Final del Éxito
-|null
+|Enviar notificaciones de la planificación al usuario bien sea del tipo Actividad o Entrenamiento.
 |-
 !Condición Final de Fallo
-|null
+|El sistema no envía ningún tipo de notificación al usuario
 |-
 !Actor Primario
 |*Usuario.
 |-
 !Disparador
-|null
+|Por lo menos haber crear alguna planificación bien sea del tipo Actividad o Entrenamiento
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Usuario ingresa a la aplicación”.
-#El sistema despliega la página principal.
-#El Usuario inicia sesión.
-#El sistema despliega el perfil del usuario.
-#El usuario selecciona la opción de “Planificar Horario”.
-#El sistema despliega la ventana de "Planificar Horario" con tres pestañas para mostrar 3 tipos de planificación (Actividad, Entrenamiento y Ambos).
-#null
-#null
+#El usuario crea una planificación bien sea de Actividad o Entrenamiento.
+#El sistema con 5 minutos por adelantado envía una notificación al usuario para indicarle que tiene un nuevo evento a realizar.
+#El usuario quiere cambiar el tiempo de notificación de mensajes.
+#El sistema tiene una opción para cambiar el tiempo de notificación.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+#El sistema muestra en pantalla algún tipo de error por pantalla.
 # El usuario selecciona la opción regresar a Planificación de horario.
 |-
 !colspan="2"|Planificación
