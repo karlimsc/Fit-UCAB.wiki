@@ -254,7 +254,7 @@
 |}
 {|
 !Caso de Uso
-|FU_CU_07_6 (Crear Planificación Entrenamiento)
+|FU_CU_07_6 (Crear Planificación Entrenamiento) (ESTa hay que Verla con mas detalles!!!!)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -303,11 +303,10 @@
 |colspan="2"|
 #Prioridad: Alta
 #Fecha: 21-05-17
-#(ESTa hay que Verla con mas detalles)
 |}
 {|
 !Caso de Uso
-|FU_CU_07_7 (Modificar Planificación Entrenamiento)
+|FU_CU_07_7 (Modificar Planificación Entrenamiento)(ESTa hay que Verla con mas detalles!!!!)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -352,7 +351,6 @@
 |colspan="2"|
 #Prioridad: Alta
 #Fecha: 25-05-17
-#(ESTa hay que Verla con mas detalles)
 |}
 {|
 !Caso de Uso
@@ -456,7 +454,7 @@
 |}
 {|
 !Caso de Uso
-|FU_CU_07_10 (Enviar Notificación)
+|FU_CU_07_10 (Enviar Notificación)(ESTa hay que Verla con mas detalles!!!!)
 |-
 !colspan="2"|Precondiciones
 |-
