@@ -472,7 +472,7 @@
 |El sistema no envía ningún tipo de notificación al usuario
 |-
 !Actor Primario
-|*Usuario.
+|*Sistema
 |-
 !Disparador
 |Por lo menos haber crear alguna planificación bien sea del tipo Actividad o Entrenamiento
