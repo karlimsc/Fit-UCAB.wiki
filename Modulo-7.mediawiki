@@ -1,5 +1,5 @@
 ==Módulo 7==
-=== Módulo para la planificación de Actividades y generar alarmas (EN PRUEBAS)===
+=== Módulo para la planificación de Actividades y generar alarmas (REVISAR)===
 
 {|
 !Caso de Uso
