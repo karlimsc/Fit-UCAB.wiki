@@ -13,7 +13,7 @@
 
 •	Gestión del perfil del usuario y página principal
 
- En este módulo se podrá 
+ Este módulo se encargará de la gestión del perfil de usuario y página principal, consultando la información correspondiente del usuario y mostrándola en el perfil del mismo, dicho perfil podrá ser modificado e inhabilitado por el usuario si este lo requiere, como también habilitarlo nuevamente. Luego el usuario podrá manejar la página principal del aplicativo donde se mostrará un resumen de sus actividades e información personal.
 
 •	Gestión de amigos basado en la libreta de contactos del móvil que posea la aplicación y en usuarios de la aplicación según la cercanía
 
