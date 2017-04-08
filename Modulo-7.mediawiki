@@ -254,7 +254,7 @@
 |}
 {|
 !Caso de Uso
-|FU_CU_07_6 (Crear Planificación Entrenamiento) (ESTa hay que Verla con mas detalles!!!!)
+|FU_CU_07_6 (Crear Planificación Entrenamiento) (ESTa hay que Verla con mas detalles)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -306,7 +306,7 @@
 |}
 {|
 !Caso de Uso
-|FU_CU_07_7 (Modificar Planificación Entrenamiento)(ESTa hay que Verla con mas detalles!!!!)
+|FU_CU_07_7 (Modificar Planificación Entrenamiento)(ESTa hay que Verla con mas detalles)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -454,7 +454,7 @@
 |}
 {|
 !Caso de Uso
-|FU_CU_07_10 (Enviar Notificación)(ESTa hay que Verla con mas detalles!!!!)
+|FU_CU_07_10 (Enviar Notificación)(ESTa hay que Verla con mas detalles)
 |-
 !colspan="2"|Precondiciones
 |-
