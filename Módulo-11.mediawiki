@@ -1,0 +1,50 @@
+==Módulo 11==
+=== Módulo para la carga de las calorías consumidas diariamente===
+
+{|
+!Caso de Uso
+|FU_CU_11_1 Cargar comida.
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar sesión.
+|-
+!Condición Final del Éxito
+|El usuario guarda el registro de los alimentos que a consumido.
+|-
+!Condición Final de Fallo
+|No se guarda el registro de los alimento de esa comida.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona la opción "Cargar comida" en el menú..
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción "Cargar comida en el menú.
+# El usuario ve una lista de los alimento que ha guardado y selecciona el que desea.
+# Al seleccionar el alimento se le muestra las calorías predeterminadas del alimento y el turno del día en el que la consumió.
+# El usuario completa el formulario del paso 3 y pulsa aceptar, lo que registra el alimento con sus calorías
+# Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 2.1: Si el usuario no ha registrado ningún alimento puede registrar un nuevo alimento(FU_CU_11_02)
+# 2.2: SI lo desea, el usuario puede ingresar las calorías consumidas sin asociarlas a ningún alimento
+# 2.2.1: El usuario selecciona la opción registro rápido, y solo ingresa las calorías y/o el turno del dia.
+# 2.2.2: El usuario presiona aceptar y la información es almacenada.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+# Prioridad: Alta
+# Fecha: 
+
+|}
