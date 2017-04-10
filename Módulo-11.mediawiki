@@ -22,29 +22,117 @@
 |*Usuario.
 |-
 !Disparador
-|El usuario selecciona la opción "Cargar comida" en el menú..
+|El usuario selecciona la opción "Cargar comida" en el menú.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El usuario selecciona la opción "Cargar comida en el menú.
-# El usuario ve una lista de los alimento que ha guardado y selecciona el que desea.
-# Al seleccionar el alimento se le muestra las calorías predeterminadas del alimento y el turno del día en el que la consumió.
-# El usuario completa el formulario del paso 3 y pulsa aceptar, lo que registra el alimento con sus calorías
-# Fin del caso de uso.
+#El usuario selecciona la opción "Cargar comida" en el menú.
+#El usuario ve una lista de los alimento que ha guardado y selecciona el que desea.
+#Al seleccionar el alimento se le muestra las calorías predeterminadas del alimento y el turno del día en el que la consumió.
+#El usuario completa el formulario del paso 3 y pulsa aceptar, lo que registra el alimento con sus calorías
+#Fin del caso de uso.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# 2.1: Si el usuario no ha registrado ningún alimento puede registrar un nuevo alimento(FU_CU_11_02)
-# 2.2: SI lo desea, el usuario puede ingresar las calorías consumidas sin asociarlas a ningún alimento
-# 2.2.1: El usuario selecciona la opción registro rápido, y solo ingresa las calorías y/o el turno del dia.
-# 2.2.2: El usuario presiona aceptar y la información es almacenada.
+#2.1 Si el alimento no se encuentra, puede ser registrado el nuevo alimento(FU_CU_11_2)
+#2.2 Si lo desea, el usuario puede ingresar las calorías consumidas sin asociarlas a ningún alimento.
+#2.2.1 El usuario selecciona la opción registro rápido, y solo ingresa las calorías y/o el turno del día.
+#2.2.2 El usuario presiona aceptar y la información es almacenada.
 |-
 !colspan="2"|Planificación
 |-
 |colspan="2"|
-# Prioridad: Alta
+# Prioridad:
 # Fecha: 
+
+|}
+
+{|
+!Caso de Uso
+|FU_CU_11_2 Registrar alimento
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión 
+|-
+!Condición Final del Éxito
+| El alimento queda almacenado.
+|-
+!Condición Final de Fallo
+|Se muestra un error y el alimento no se guarda.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona la opción "Registrar alimento" en el menú.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción "Registrar alimento" en el menú.
+#El usuario llena un formulario con los datos del alimento.
+#El usuario le da guardar y el alimento se almacena satisfactoriamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario selecciona la opción regresar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: 
+#Fecha: 
+
+|}
+
+
+
+{|
+!Caso de Uso
+|FU_CU_11_3 Seguimiento de Calorías.
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión 
+# Haber cargado alguna comida y/o haber registrado ejercicio
+|-
+!Condición Final del Éxito
+| El usuario puede visualizar mediante un gráfico el registro de las calorías consumidas y las quemadas por ejercicios.
+|-
+!Condición Final de Fallo
+|El usuario no puede visualizar la ganancia o pérdida total de calorías.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona la opción "Seguimiento de calorías" en el menú.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción  "Seguimiento de calorías" en el menú.
+# El usuario ve las calorías consumidas, junto con las calorías quemadas por el ejercicio, el registro se puede ver por un rango de fechas y se puede descomponer en: día, semana, mes.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario selecciona la opción regresar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: 
+#Fecha: 
 
 |}
