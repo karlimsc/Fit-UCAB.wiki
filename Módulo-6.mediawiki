@@ -1,4 +1,4 @@
-==Módulo 8==
+==Módulo 6==
 === Módulo de gestión de retos, Los retos pueden ser compartidos con amigos===
 
 {|
