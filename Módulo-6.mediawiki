@@ -21,7 +21,7 @@
 |*Usuario.
 |-
 !Disparador
-|El usuario selecciona la opción “Crear Entrenamiento Personalizado”..
+|El usuario selecciona la opción “Crear Entrenamiento Personalizado”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
