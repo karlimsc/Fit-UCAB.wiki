@@ -5,7 +5,7 @@
 * [Módulo 3]
 * [Módulo 4]
 * [Módulo 5]
-* [Módulo 6]
+* [Módulo 6](https://github.com/karlimsc/Fit-UCAB.wiki.git)
 * [Módulo 7](https://github.com/karlimsc/Fit-UCAB/wiki/MODULO-7)
 * [Módulo 8](https://github.com/karlimsc/Fit-UCAB/wiki/Modulo-8)
 * [Módulo 9](https://github.com/karlimsc/Fit-UCAB/wiki/M%C3%B3dulo-9)
