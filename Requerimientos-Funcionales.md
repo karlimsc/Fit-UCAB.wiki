@@ -46,7 +46,9 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
-| FU_RF_06_01 | El sistema deberá  |Alta|
+| FU_RF_06_01 | El sistema deberá poder compartir con  los amigos en la aplicación  los entrenamientos personalizados.   |Alta|
+| FU_RF_06_02 | El sistema deberá permitir la gestión de entrenamientos |Alta|
+| FU_RF_06_03 | El sistema contará  con la preferencia de elegir el nivel de entrenamientos ya sea básico, intermedio o avanzado para los entrenamientos preterminados de la aplicación.|Alta|
 
 #### Módulo 7 
 
