@@ -1,43 +1,38 @@
 ==Módulo 6==
-=== Módulo de gestión de retos, Los retos pueden ser compartidos con amigos===
+=== Modulo para la gestion de entrenamiento personal. El entrenamiento puede sercompartido con amigos.===
 
 {|
 !Caso de Uso
-|FU_CU_08_1 (Creación de reto)
+|FU_CU_06_1 (Crear Entrenamiento Personalizado )
 |-
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
 # Conexión de Red.
-# Instalar la aplicación.
-# Iniciar Sesión 
+# Elegir Opción Agregar .
 |-
 !Condición Final del Éxito
-|Usuario se registra un reto personalizado exitosa mente.
+|Usuario crea entrenamiento exitosamente.
 |-
 !Condición Final de Fallo
-|El usuario no logra realizar el registro de un reto personalizado.
+|El usuario no logra crear un entrenamiento personalizado.
 |-
 !Actor Primario
 |*Usuario.
 |-
 !Disparador
-|El usuario selecciona la opción “Agregar”.
+|El usuario selecciona la opción “Crear Entrenamiento Personalizado”..
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Usuario ingresa a la aplicación”.
-#El sistema despliega la página principal.
-#El Usuario inicia sesión.
-#El sistema despliega el perfil del usuario.
-#El usuario selecciona la opción de “Mis retos”.
-#El sistema despliega la ventana de "Mis retos".
-#El usuario selecciona el botón "Agregar".
-#El usuario elije la actividad involucrada y reglas del reto personalizado.
-#El usuario elije si quiere un reto individual o compartido por un grupo de amigos.
-#El sistema muestra un mensaje de registro de reto personalizado completado.
-#El usuario finaliza el registro de reto personalizado.
+#El Usuario ingresa al módulo de entrenamiento.
+#El sistema despliega la página de entrenamientos.
+#El usuario selecciona la opción de crear “entrenamiento personalizado”.
+#El sistema despliega la ventana de creación de entrenamiento.
+#El usuario llena los campos necesarios para el entrenamiento.
+#El sistema muestra un mensaje de creación completada.
+#El usuario finaliza la creación del entrenamiento.
 #Fin del caso de uso.
 |-
 !colspan="2"|Extensiones
@@ -55,42 +50,36 @@
 
 {|
 !Caso de Uso
-|FU_CU_08_2 (Eliminar Reto)
+|FU_CU_06_2  (Modificar Entrenamiento Personalizado)
 |-
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
 # Conexión de Red.
-# Instalar la aplicación.
-# Iniciar Sesión
-# Reto en curso 
+# Elegir Opción Modificar.
 |-
 !Condición Final del Éxito
-|Usuario elimina un reto en curso exitosamente.
+|Usuario modifica entrenamiento exitosamente.
 |-
 !Condición Final de Fallo
-|El usuario no logra realizar la eliminación del reto.
+|El usuario no logre modificar un entrenamiento personalizado.
 |-
 !Actor Primario
 |*Usuario.
 |-
 !Disparador
-|El usuario selecciona la opción “Eliminar”.
+|El usuario selecciona la opción “Modificar Entrenamiento Personalizado”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Usuario ingresa a la aplicación”.
-#El sistema despliega la página principal.
-#El Usuario inicia sesión.
-#El sistema despliega el perfil del usuario.
-#El usuario selecciona la opción de “Mis retos”.
-#El sistema despliega la ventana de "Mis retos".
-#El usuario selecciona un reto en curso.
-#El sistema despliega la información del reto seleccionado.
-#El usuario selecciona la opción de "Eliminar".
-#El sistema muestra un mensaje de eliminación de reto realizado exitosa mente.
-#El usuario finaliza la eliminación de un reto.
+#El Usuario ingresa al módulo de entrenamiento.
+#El sistema despliega la página de entrenamientos.
+#El usuario selecciona la opción de modificar “entrenamiento personalizado”.
+#El sistema despliega la ventana de modificación de entrenamiento.
+#El usuario llena los campos necesarios para la modificación.
+#El sistema muestra un mensaje de modificación completada.
+#El usuario finaliza la modificación.
 #Fin del caso de uso.
 |-
 !colspan="2"|Extensiones
@@ -101,47 +90,44 @@
 !colspan="2"|Planificación
 |-
 |colspan="2"|
-#Prioridad: Media
+#Prioridad: Alta
 #Fecha: 
 
 |}
-
 {|
 !Caso de Uso
-|FU_CU_08_3 (Opción de filtrar retos)
+|FU_CU_06_3  (Eliminar Entrenamiento Personalizado)
+
 |-
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
 # Conexión de Red.
-# Instalar la aplicación.
-# Iniciar Sesión
+# Elegir Opción Modificar.
+
 |-
 !Condición Final del Éxito
-|El sistema muestra los resultados esperados por el usuario.
+|Usuario elimina entrenamiento exitosamente.
 |-
 !Condición Final de Fallo
-|El sistema no logra mostrar los resultados esperados por el usuario.
+|El usuario no logra eliminar un entrenamiento personalizado.
 |-
 !Actor Primario
 |*Usuario.
 |-
 !Disparador
-|El usuario selecciona una opción de la lista "Filtrar".
+|El usuario selecciona la opción “Eliminar Entrenamiento Personalizado”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El Usuario ingresa a la aplicación”.
-#El sistema despliega la página principal.
-#El Usuario inicia sesión.
-#El sistema despliega el perfil del usuario.
-#El usuario selecciona la opción de “Mis retos”.
-#El sistema despliega la ventana de "Mis retos".
-#El usuario selecciona la lista "Filtrar Retos por:".
-#El sistema despliega la lista "Filtrar Retos por:".
-#El usuario selecciona la opción de filtro que desee.
-#El sistema muestra la lista de retos actualizada según la elección del usuario .
+#El Usuario ingresa al módulo de entrenamiento.
+#El sistema despliega la página de entrenamientos.
+#El usuario selecciona la opción de “eliminar entrenamiento personalizado”.
+#El sistema despliega la ventana de entrenamientos que se pueden eliminar.
+#El usuario selecciona el entrenamiento a eliminar.
+#El sistema muestra un mensaje de eliminación completada.
+#El usuario finaliza la eliminación.
 #Fin del caso de uso.
 |-
 !colspan="2"|Extensiones
@@ -152,7 +138,55 @@
 !colspan="2"|Planificación
 |-
 |colspan="2"|
-#Prioridad: Bajo
+#Prioridad: Alta
+#Fecha: 
+
+|}
+{|
+!Caso de Uso
+|FU_CU_06_4  (Compartir Entrenamiento Personalizado)
+
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Elegir Opción Compartir.
+
+|-
+!Condición Final del Éxito
+|Usuario comparte entrenamiento exitosamente.
+|-
+!Condición Final de Fallo
+|El usuario no logra compartir un entrenamiento personalizado.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona la opción “Compartir”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Usuario ingresa al módulo de entrenamiento.
+#El sistema despliega la página de entrenamientos.
+#El usuario selecciona la opción de “compartir entrenamiento personalizado”.
+#El sistema despliega la ventana de compartir entrenamiento.
+#El usuario llena el entrenamiento a compartir.
+#El sistema muestra un mensaje de compartir exitosamente.
+#El usuario finaliza de compartir entrenamiento.
+#Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
 #Fecha: 
 
 |}
