@@ -58,7 +58,7 @@
 |colspan="2"|
 # Conexión de Red.
 # Instalar la aplicación.
-# Iniciar Sesión 
+# Iniciar Sesión. 
 |-
 !Condición Final del Éxito
 | El alimento queda almacenado.
@@ -103,7 +103,7 @@
 |colspan="2"|
 # Conexión de Red.
 # Instalar la aplicación.
-# Iniciar Sesión 
+# Iniciar Sesión. 
 # Haber cargado alguna comida y/o haber registrado ejercicio
 |-
 !Condición Final del Éxito
@@ -149,7 +149,7 @@
 |colspan="2"|
 # Conexión de Red.
 # Instalar la aplicación.
-# Iniciar Sesión 
+# Iniciar Sesión. 
 # Registro de calorías.
 |-
 !Condición Final del Éxito
@@ -244,7 +244,7 @@
 |colspan="2"|
 # Conexión de Red.
 # Instalar la aplicación.
-# Iniciar Sesión 
+# Iniciar Sesión. 
 # Registro de algún alimento nuevo.
 |-
 !Condición Final del Éxito
@@ -292,14 +292,14 @@
 |colspan="2"|
 # Conexión de Red.
 # Instalar la aplicación.
-# Iniciar Sesión 
+# Iniciar Sesión. 
 # Registro de alguna comida en el día.
 |-
 !Condición Final del Éxito
-|El usuario pueda consultar la lista
+|El usuario pueda consultar la lista.
 |-
 !Condición Final de Fallo
-|El usuario no pueda consultar la lista
+|El usuario no pueda consultar la lista.
 |-
 !Actor Primario
 |*Usuario.
@@ -340,7 +340,7 @@
 |colspan="2"|
 # Conexión de Red.
 # Instalar la aplicación.
-# Iniciar Sesión 
+# Iniciar Sesión. 
 # Registro de alguna comida en el día.
 |-
 !Condición Final del Éxito
