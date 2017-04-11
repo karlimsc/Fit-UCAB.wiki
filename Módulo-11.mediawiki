@@ -333,7 +333,7 @@
 
 {|
 !Caso de Uso
-|FU_CU_11_8 Sugerencia de comida.
+|FU_CU_11_8 Modificar comida.
 |-
 !colspan="2"|Precondiciones
 |-
