@@ -142,7 +142,7 @@
 
 {|
 !Caso de Uso
-|FU_CU_11_4 Compartir el seguimiento de calorias
+|FU_CU_11_4 Compartir el seguimiento de calorías
 |-
 !colspan="2"|Precondiciones
 |-
@@ -162,21 +162,21 @@
 |*Usuario.
 |-
 !Disparador
-|El usuario presiona la opción de icono de compartir en la ventana.
+|El usuario presiona el icono de compartir.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
 #El usuario selecciona la opción  "Seguimiento de calorías" en el menú.
 #La aplicación muestra el gráfico del historial con la relación de sus calorías.
-#El usuario presiona la opción para compartir el historial.
+#El usuario presiona el icono de compartir.
 #La aplicación muestra una lista de contactos.
-#El usuario escoge con quien desea compartir el historial.
+#El usuario escoge con quien/es desea compartir el historial.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#El usuario selecciona la opción regresar.
+#El usuario selecciona la opción cancelar.
 |-
 !colspan="2"|Planificación
 |-
@@ -197,8 +197,8 @@
 |colspan="2"|
 # Conexión de Red.
 # Instalar la aplicación.
-# Iniciar Sesión 
-# Registro de calorías.
+# Iniciar Sesión.
+# Registro de algún alimento nuevo.
 |-
 !Condición Final del Éxito
 | El usuario comparte el alimento.
@@ -210,20 +210,117 @@
 |*Usuario.
 |-
 !Disparador
-|El usuario presiona la opción de icono de compartir en la ventana.
+|El usuario presiona el de icono de compartir.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario selecciona la opción  "Seguimiento de calorías" en el menú.
-#La aplicación muestra el gráfico del historial con la relación de sus calorías.
-#El usuario presiona la opción para compartir el historial.
+#El usuario presiona la opción "Alimentos".
+#El usuario busca el alimento agregado.
+#El usuario presiona el icono de compartir.
 #La aplicación muestra una lista de contactos.
-#El usuario escoge con quien desea compartir el historial.
+#El usuario selecciona con quien/es desea compartir el alimento.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+#El usuario selecciona la opción cancelar.
+#Si el usuario no tiene ningún alimento registrado, puede registrar uno nuevo(FU_CU_11_2).
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: 
+#Fecha: 
+
+|}
+
+{|
+!Caso de Uso
+|FU_CU_11_6 Editar alimento
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión 
+# Registro de algún alimento nuevo.
+|-
+!Condición Final del Éxito
+| El usuario modifica el alimento.
+|-
+!Condición Final de Fallo
+|El usuario no modifica el alimento.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario presiona la opción "Editar alimento".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario presiona la opción "Alimentos".
+#El usuario busca el alimento agregado.
+#El usuario presiona la opción "Editar alimento".
+#El sistema habilita los campos para editar.
+#El usuario edita los campos.
+#El usuario acepta los cambios.
+#El sistema guarda los cambios.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario selecciona la opción cancelar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: 
+#Fecha: 
+
+|}
+
+{|
+!Caso de Uso
+|FU_CU_11_7 Sugerencia de comida.
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión 
+# Registro de alguna comida en el día.
+|-
+!Condición Final del Éxito
+|El usuario pueda consultar la lista
+|-
+!Condición Final de Fallo
+|El usuario no pueda consultar la lista
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario presiona la opción "Sugerencias".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario presiona la opción "Sugerencias".
+#El sistema muestra las lista con las sugerencias.
+#El usuario selecciona una sugerencia.
+#El sistema muestra detalles de la sugerencia.
+#El usuario acepta la sugerencia y lo agrega a su alimentación diaria.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario luego de ver los detalle rechaza la sugerencia.
+#El sistema muestra de nuevo la lista de sugerencia.
 #El usuario selecciona la opción regresar.
 |-
 !colspan="2"|Planificación
