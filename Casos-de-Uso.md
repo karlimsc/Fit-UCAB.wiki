@@ -10,4 +10,4 @@
 * [Módulo 8](https://github.com/karlimsc/Fit-UCAB/wiki/Modulo-8)
 * [Módulo 9](https://github.com/karlimsc/Fit-UCAB/wiki/M%C3%B3dulo-9)
 * [Módulo 10]
-* [Módulo 11]
+* [Módulo 11](https://github.com/karlimsc/Fit-UCAB/wiki/M%C3%B3dulo-11)
