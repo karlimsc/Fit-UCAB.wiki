@@ -49,7 +49,7 @@
 
 •	Gestión para la carga de calorías consumidas diariamente
 
- En este módulo se podrá
+ En este módulo se podrá llevar un registro diario de las calorías que consuma el usuario mediante el registro de sus comidas y alimentos, ademas podrá apreciar con un gráfico la relación que hay entre las calorías que consume y las que quema con las actividades físicas, tomando en cuenta la necesidad de querer compartir información el usuario tendrá la posibilidad de compartir alimentos personalizados, la gráfica de seguimiento de las calorías y finalizando con sugerencias de comidas basándose en las calorías ya consumidas.
 
 
 ### Características del Usuario
