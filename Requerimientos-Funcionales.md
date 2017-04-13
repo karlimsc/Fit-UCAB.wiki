@@ -2,7 +2,7 @@
 
 A continuación se describen los requerimientos Funcionales, divididos por Módulos.
 
-#### Módulo 1 Ingreso y gestión de registro de usuario. 
+#### Módulo 1 
 
 | Identificador |      Requerimiento      |     Prioridad     |
 |:-------------:|:-----------------------:|:-----------------:|
@@ -10,7 +10,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | FU_RF_01_02 | El sistema deberá permitir el login del usuario |Media|
 | FU_RF_01_03 | El sistema deberá recuperar la contraseña del usuario |Baja|
 
-#### Módulo 2 Módulo para la gestión del perfil del usuario y página inicial (home).  
+#### Módulo 2 
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
@@ -38,9 +38,14 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 #### Módulo 5 
 
-|  Identificador    |      Requerimiento      |     Prioridad     |
-|:-----------------:|:-----------------------:|:-----------------:|
-| FU_RF_05_01 | El sistema deberá  |Alta|
+|  Identificador    |      Requerimiento      |     Prioridad     | 
+|:-----------------:|:-----------------------:|:-----------------:| 
+| FU_RF_05_01 | El sistema deberá crear registros de actividades fisicas  |Alta| 
+| FU_RF_05_02 | El sistema deberá permitir seleccionar el tipo de actividad fisica a realizar |Alta| 
+| FU_RF_05_03 | El sistema pemitira al usuario seleccionar si la actividad fisica se medira de forma manual o automatica |Alta| 
+| FU_RF_05_04 | El sistema debera realizar de manera automatica el calculo de la trayectoria del ejercicio realizado |Alta|
+| FU_RF_05_05| El sistema debera mostrar la trayectoria realizada en el mapa |Alta|
+
 
 #### Módulo 6 
 
@@ -57,6 +62,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 | FU_RF_07_01 | El sistema deberá gestionar la planificacion al usuario de sus actividades y entrenamientos |Muy Alta|
 | FU_RF_07_02 | El sistema deberá notificar al usuario el proximo eventos a relaizar en un determinado tiempo, 5 minutos por defecto |Alta|
 | FU_RF_07_03 | El sistema permite al usuario configurar el tiempo de notificaciones |Media|
+
 #### Módulo 8 
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
