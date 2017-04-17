@@ -95,4 +95,8 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
-| FU_RF_11_01 | El sistema deberá  |Alta|
+| FU_RF_11_01 | El sistema deberá permitirle al usuario agregar a una lista  los alimentos que consume, pudiendo indicar distinto datos informativos sobre el alimento. Esta lista se podrá modificar  |Alta|
+| FU_RF_11_02 | El sistema deberá permitirle al usuario la capacidad de indicar el alimento que ha consumido para ciertos momentos del dia. Esta selección de alimentos se dará de la lista de alimentos que ha agregado el usuario previamente  |Alta|
+| FU_RF_11_03 | El sistema generará un gráfico, indicandole al usuario la relación entre las calorías consumidas y las calorías quemadas por el ejercicio dentro de un periodo de tiempo determinado.  |Alta|
+| FU_RF_11_04 | El sistema podrá generar una sugerencia del alimento que debe consumir en base las calorías recomendadas para los distintos momentos del dia. El alimento sale de la lista de alimentos que ha agregado el usuario  |Media|
+| FU_RF_11_05 | El sistema deberá permitirle al usuario compartir la información generada del gráfico y las alimentos que consume con otros usuarios de la aplicación que tenga en sus contactos  |Baja|
