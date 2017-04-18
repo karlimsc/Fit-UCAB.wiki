@@ -1,0 +1,177 @@
+==Módulo 4==
+
+=== Módulo para la gestión de la configuración y notificaciones===
+
+{|
+!Caso de Uso
+|FU_CU_04_01 (Modificar Radio de Cercanía)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Sesión iniciada.
+# Usuario en su estado de perfil.
+|-
+!Condición Final del Éxito
+|El usuario dispone de un radio de cercanía nuevo para localizar nuevos usuarios
+|-
+!Condición Final de Fallo
+|El usuario dispone del mismo radio de cercanía antes de intentar la modificación.
+|-
+!Actor Primario
+|Usuario logueado.
+|-
+!Disparador
+|Salir del estado de perfil habiendo modificado el slider titulado “Radio de Cercanía”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Usuario modifica la posición del slider “Radio de Cercanía”.
+#El sistema muestra el radio de cercanía nuevo.
+#El usuario sale del estado del perfil.
+#El sistema actualiza la información mostrada en la página principal con las nuevas configuraciones
+#Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+
+|}
+
+{|
+!Caso de Uso
+|FU_CU_04_02 (Cambiar el Idioma)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Sesión iniciada.
+# Usuario en su estado de perfil.
+|-
+!Condición Final del Éxito
+|El sistema cambia al idioma seleccionado por el usuario.
+|-
+!Condición Final de Fallo
+|El sistema se mantiene en el idioma seleccionado antes de intentar el cambio.
+|-
+!Actor Primario
+|Usuario logueado.
+|-
+!Disparador
+|Salir del estado de perfil habiendo modificado la opción de idioma.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Usuario cambia la opción antes seleccionada de idioma (Español a inglés, o inglés a español).
+#El sistema muestra la nueva opción seleccionada.
+#El usuario sale del estado del perfil.
+#El sistema actualiza los textos a mostrar en el idioma escogido.
+#Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+
+|}
+
+{|
+!Caso de Uso
+|FU_CU_04_03 (Cambiar Unidades) 
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Sesión iniciada.
+# Usuario en su estado de perfil.
+|-
+!Condición Final del Éxito
+|El usuario cuenta con la comodidad de elegir las unidades que se usará en la aplicación.
+|-
+!Condición Final de Fallo
+|El sistema se mantiene en la unidad seleccionada antes de intentar el cambio.
+|-
+!Actor Primario
+|Usuario logueado.
+|-
+!Disparador
+|Salir del estado de perfil habiendo modificado las unidades.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#Usuario cambia la opción antes seleccionada de unidades (Kilómetros o Millas).
+#El sistema muestra la nueva opción seleccionada.
+#El usuario sale del estado del perfil.
+#El sistema actualiza las unidades mostradas.
+#Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+
+|}
+
+{|
+!Caso de Uso
+|FU_CU_04_04 (Recibir  Correo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Sesión iniciada.
+|-
+!Condición Final del Éxito
+|El sistema enviará un correo cada vez que se cumplan ciertas actividades establecidas por el usuario.
+|-
+!Condición Final de Fallo
+|El sistema no enviará un correo si el usuario no marca la opción deseada.
+|-
+!Actor Primario
+|Usuario logueado.
+|-
+!Disparador
+|Actividades marcadas por el usuario.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario asigna que notificaciones desea.
+#El sistema revisa cuando se cumplen estas notificaciones.
+#El sistema envía un correo informativo cada vez que se cumplan y tengan las notificaciones marcadas.
+#Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+
+|}
