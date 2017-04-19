@@ -190,3 +190,96 @@
 #Fecha: 
 
 |}
+{|
+!Caso de Uso
+|FU_CU_06_5  (Eliminar entrenamiento personalizado compartido)
+
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión
+# Existir entrenamientos compartidos.
+|-
+!Condición Final del Éxito
+|El actor primario eliminará los entrenamientos personalizados compartidos con él.
+|-
+!Condición Final de Fallo
+|El actor primario no podrá eliminar los entrenamientos personalizados compartidos con él.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona la opción “Entrenamientos compartidos”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El Usuario ingresa a la aplicación.
+# El Usuario inicia sesión.
+# El Usuario selecciona el menú de entrenamiento.
+# El Usuario selecciona “Entrenamientos compartidos”.
+# Fin del caso de uso.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Medio
+#Fecha: 
+
+|}
+{|
+!Caso de Uso
+|FU_CU_06_6  (Eliminar entrenamiento preterminado)
+
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión
+# Existir entrenamientos preterminados.
+
+
+|-
+!Condición Final del Éxito
+|El actor primario eliminará el entrenamiento preterminado.
+|-
+!Condición Final de Fallo
+|El actor primario no podrá eliminar el entrenamiento preterminado
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona la opción “Eliminar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El Usuario ingresa a la aplicación.
+# El Usuario inicia sesión.
+# El Usuario selecciona el menú de entrenamiento.
+# El Usuario selecciona “Entrenamientos”.
+# El Usuario selecciona entrenamiento preterminado.
+# El Usuario presiona la opción “Eliminar”
+# Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Medio
+#Fecha: 
+
+|}
