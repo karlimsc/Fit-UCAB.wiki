@@ -156,3 +156,106 @@
 #Fecha: 
 
 |}
+
+{|
+!Caso de Uso
+|FU_CU_08_4 (Información de reto seleccionado)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+1. Coneccion de red
+2. Instalar Aplicación
+3. Iniciar Sesión
+4. Retos ya creados
+|-
+!Condición Final del Éxito
+|Muestra la información del reto exitosa mente.
+|-
+!Condición Final de Fallo
+|No logra mostrar la información del reto.
+|-
+!Actor Primario
+|*Sistema.
+|-
+!Disparador
+|Seleccionar un reto listado.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Usuario ingresa a la aplicación”.
+#El sistema despliega la página principal.
+#El Usuario inicia sesión.
+#El sistema despliega el perfil del usuario.
+#El usuario selecciona la opción de “Mis retos”.
+#El sistema despliega la ventana de "Mis retos".
+#El usuario selecciona el reto de su preferencia.
+#El sistema muestra a la información del reto selccionado.
+#Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Media
+#Fecha: 
+
+|}
+
+{|
+!Caso de Uso
+|FU_CU_08_5 (Elegir amigos para el reto)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+1.Conexion de red
+2. Instalar Aplicación
+3. Iniciar Sesión
+|-
+!Condición Final del Éxito
+|Selecciona todos sus amigos exitosa mente.
+|-
+!Condición Final de Fallo
+|No logra seleccionar todos los amigos que quiera.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Seleccionar Reto con amigos.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Usuario ingresa a la aplicación”.
+#El sistema despliega la página principal.
+#El Usuario inicia sesión.
+#El sistema despliega el perfil del usuario.
+#El usuario selecciona la opción de “Mis retos”.
+#El sistema despliega la ventana de "Mis retos".
+#El usuario selecciona "Agregar" reto.
+#El sistema muestra la ventana con la información necesaria para crear un reto.
+#El usuario selecciona "Crear reto con amigos"
+#El sistema despliega una ventana emergente con todos los amigos del usuario.
+#Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Baja
+#Fecha: 
+
+|}
+
+
