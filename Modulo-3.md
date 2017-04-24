@@ -1,5 +1,5 @@
 ==Módulo 3==
-=== Módulo para la gestión de amigos basado en la libreta de contactos del móvil ===
+=== Módulo para la gestión de amigos basado en la libreta de contactos del móvil (proceso on-boarding)===
 
 {|
 !Caso de Uso
