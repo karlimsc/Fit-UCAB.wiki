@@ -37,7 +37,6 @@
 #El sistema muestra los amigos con y sin la aplicación.
 #El usuario selecciona el botón Agregar amigo.
 #Fin del caso de uso.
-
 |-
 !colspan="2"|Extensiones
 |-
@@ -88,7 +87,6 @@
 #El sistema muestra los amigos con y sin la aplicación.
 #El usuario selecciona el botón Enviar Invitación.
 #Fin del caso de uso.
-
 |-
 !colspan="2"|Extensiones
 |-
@@ -139,7 +137,6 @@
 #El sistema muestra al amigo seleccionado.
 #El usuario selecciona el botón Eliminar Amigo.
 #Fin del caso de uso.
-
 |-
 !colspan="2"|Extensiones
 |-
@@ -188,7 +185,6 @@
 #El sistema despliega el menú principal.
 #El usuario selecciona la opción Amigos.
 #Fin del caso de uso.
-
 |-
 !colspan="2"|Extensiones
 |-
@@ -237,7 +233,6 @@
 #El sistema despliega la ventana Amigos.
 #El usuario selecciona el botón Libreta.
 #Fin del caso de uso.
-
 |-
 !colspan="2"|Extensiones
 |-
@@ -286,7 +281,6 @@
 #El sistema despliega la ventana Amigos.
 #El usuario selecciona el botón Cerca de ti.
 #Fin del caso de uso.
-
 |-
 !colspan="2"|Extensiones
 |-
@@ -335,7 +329,6 @@
 #El sistema despliega la ventana Amigos.
 #El usuario selecciona el botón Buscar.
 #Fin del caso de uso.
-
 |-
 !colspan="2"|Extensiones
 |-
@@ -384,7 +377,6 @@
 #El sistema despliega la ventana Amigos.
 #El usuario selecciona el botón Compartir Reto.
 #Fin del caso de uso.
-
 |-
 !colspan="2"|Extensiones
 |-
@@ -433,7 +425,6 @@
 #El sistema despliega la ventana Amigos.
 #El usuario selecciona el botón Compartir entrenamiento.
 #Fin del caso de uso.
-
 |-
 !colspan="2"|Extensiones
 |-
