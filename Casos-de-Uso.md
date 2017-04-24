@@ -2,7 +2,7 @@
 
 * [Módulo 1](https://github.com/karlimsc/Fit-UCAB/wiki/M%C3%B3dulo-1)
 * [Módulo 2](https://github.com/karlimsc/Fit-UCAB/wiki/Modulo-2)
-* [Módulo 3]
+* [Módulo 3](https://github.com/karlimsc/Fit-UCAB/wiki/Modulo-3)
 * [Módulo 4](https://github.com/karlimsc/Fit-UCAB/wiki/M%C3%B3dulo-4)
 * [Módulo 5](https://github.com/karlimsc/Fit-UCAB/wiki/Modulo-5)
 * [Módulo 6](https://github.com/karlimsc/Fit-UCAB/wiki/M%C3%B3dulo-6)
