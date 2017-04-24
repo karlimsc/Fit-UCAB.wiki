@@ -211,7 +211,7 @@
 # Iniciar Sesión en la aplicación.
 |-
 !Condición Final del Éxito
-|El usuario visualizar los contactos (con y sin aplicación).
+|El usuario visualizar los contactos con y sin aplicación.
 |-
 !Condición Final de Fallo
 |El usuario no logro visualizar los contactos.
