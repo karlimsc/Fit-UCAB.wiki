@@ -17,7 +17,7 @@
 
 •	Gestión de amigos basado en la libreta de contactos del móvil que posea la aplicación y en usuarios de la aplicación según la cercanía
 
- En este módulo se podrá 
+ Este módulo se encargará en la gestión de "amigos"; basado en la libreta de contactos del móvil que posea la aplicación Fit-UCAB, y además, en usuarios de la aplicación según la cercanía. Se podrá: agregar, eliminar, listar amigos agregados, listar amigos con y sin la aplicación, enviar invitación para descargar la aplicación a los amigos en dicha libreta de contacto. Posee un motor de búsqueda de los amigos y contactos, además de poder buscar amigos por cercanía, compartir retos y entrenamientos con sus amigos.   
 
 •	Gestión de la configuración y notificaciones. Unidades (kilómetros o millas), Radio de cercanía, Idioma(inglés o español)
 
