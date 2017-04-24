@@ -21,7 +21,7 @@
 
 •	Gestión de la configuración y notificaciones. Unidades (kilómetros o millas), Radio de cercanía, Idioma(inglés o español)
 
-En este módulo el usuario cuenta con la función de regular el radio de cercanía, para localizar aquellos usuarios de la misma aplicación, de igual modo, el sistema tendrá la opción de cambiar el idioma en la aplicación bien sea en inglés o español. Por otro lado, cuenta con la preferencia de elegir las unidades bien sea en kilómetros o millas para las distintas actividades que exponga la aplicación. Y por último, el sistema  tendrá  el campo de notificaciones el cual le proporcionará al usuario una asistencia sobre las distintas actividades incluidas en la aplicación. 
+En este módulo se encargará de regular el radio de cercanía, para localizar aquellos usuarios de la misma aplicación, de igual modo, el sistema tendrá la opción de cambiar el idioma en la aplicación bien sea en inglés o español. Por otro lado, cuenta con la preferencia de elegir las unidades bien sea en kilómetros o millas para las distintas actividades que exponga la aplicación. Y por último, el sistema  tendrá  el campo de notificaciones el cual le proporcionará al usuario una asistencia sobre las distintas actividades incluidas en la aplicación. 
 
 •	Gestión de una actividad. Las actividades pueden ser de dos tipos: caminar o trotar y se pueden registrar manual o automáticamente
 
