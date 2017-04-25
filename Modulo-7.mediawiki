@@ -254,7 +254,7 @@
 |}
 {|
 !Caso de Uso
-|FU_CU_07_6 (Crear Planificación Entrenamiento) (ESTa hay que Verla con mas detalles)
+|FU_CU_07_6 (Crear Planificación Entrenamiento) 
 |-
 !colspan="2"|Precondiciones
 |-
@@ -278,12 +278,10 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El usuario elije un nivel de entrenamiento entre principiante e intermedio.
-#El sistema muestra en un campo la duración del entrenamiento (6 meses, 1 año, etc)
-#El sistema reconoce el nivel de entrenamiento y muestra en pantalla los tipos de ejercicios para el entrenamiento elegido.
-#El usuario elije nivel avanzado.
+#El usuario elije un nivel de entrenamiento entre principiante, intermedio y avanzado.
 #El sistema muestra dos campos para indicar la fecha de inicio y la fecha final de la rutina de entrenamiento.
-#El sistema muestra los entrenamientos del tipo avanzado.
+#El usuario presiona el botón SIGUIENTE para procesar las opciones seleccionadas.
+#El sistema reconoce el nivel de entrenamiento y muestra en pantalla los tipos de ejercicios para el entrenamiento elegido.
 #El usuario elije los días en que va a realizar los entrenamientos, y los horarios en que puede hacer los ejercicios de dichos entrenamientos.
 #El sistema registra un entrenamiento exitosamente.
 |-
