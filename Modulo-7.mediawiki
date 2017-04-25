@@ -304,7 +304,7 @@
 |}
 {|
 !Caso de Uso
-|FU_CU_07_7 (Modificar Planificación Entrenamiento)(ESTa hay que Verla con mas detalles)
+|FU_CU_07_7 (Modificar Planificación Entrenamiento)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -452,7 +452,7 @@
 |}
 {|
 !Caso de Uso
-|FU_CU_07_10 (Enviar Notificación)(ESTa hay que Verla con mas detalles)
+|FU_CU_07_10 (Enviar Notificación)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -477,9 +477,7 @@
 |-
 |colspan="2"|
 #El usuario crea una planificación bien sea de Actividad o Entrenamiento.
-#El sistema con 5 minutos por adelantado envía una notificación al usuario para indicarle que tiene un nuevo evento a realizar.
-#El usuario quiere cambiar el tiempo de notificación de mensajes.
-#El sistema tiene una opción para cambiar el tiempo de notificación.
+#El sistema con 10 minutos por adelantado envía una notificación al usuario para indicarle que tiene un nuevo evento a realizar.
 |-
 !colspan="2"|Extensiones
 |-
