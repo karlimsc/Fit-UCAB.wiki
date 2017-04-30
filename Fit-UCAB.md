@@ -35,7 +35,7 @@ El proyecto tendrá como nombre “**FIT-UCAB**”. La misión de esta aplicaci�
 ===
 
 * IEEE Recommended Practice for Software Requirements Specification. ANSI/IEEE 830, 1998.
-* Carlo magurno, C.M. (2017). FIT-UCAB PROYECTO DE DESARROLLO DE SOFTWARE 1617B SECCIÓN 2. Caracas
+* Carlo Magurno, C.M. (2017). FIT-UCAB PROYECTO DE DESARROLLO DE SOFTWARE 1617B SECCIÓN 2. Caracas
 
 ### Resumen 
 ====
