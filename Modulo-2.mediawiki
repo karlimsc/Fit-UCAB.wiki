@@ -99,7 +99,7 @@
 
 {|
 !Caso de Uso
-|FU_CU_02_5 Desplegar pagina de inicio (home).
+|FU_CU_02_3 Desplegar pagina de inicio (home).
 |-
 !colspan="2"|Precondiciones
 |-
