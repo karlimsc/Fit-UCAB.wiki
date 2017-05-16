@@ -16,9 +16,7 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 |:-----------------:|:-----------------------:|:-----------------:|
 | FU_RF_02_01 | El sistema deberá permitir consultar el perfil del usuario   |Alta|
 | FU_RF_02_02 | El sistema deberá permitir modificar el perfil del usuario  |Alta|
-| FU_RF_02_03 | El sistema deberá permitir inhabilitar el perfil del usuario  |Alta|
-| FU_RF_02_04 | El sistema deberá permitir habilitar el perfil del usuario  |Alta|
-| FU_RF_02_05 | El sistema deberá permitir manejar la página principal (home)  |Alta|
+| FU_RF_02_03 | El sistema deberá permitir manejar la página principal (home)  |Alta|
 
 #### Módulo 3 
 
