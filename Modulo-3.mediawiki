@@ -307,7 +307,7 @@
 # Iniciar Sesión en la aplicación.
 |-
 !Condición Final del Éxito
-|El agrego el contacto con exito.
+|El usuario agrego el contacto con exito.
 |-
 !Condición Final de Fallo
 |El usuario no logro buscar amigos por cercanía.
@@ -329,6 +329,56 @@
 #El sistema despliega la ventana Amigos.
 #El usuario selecciona el botón Cerca de ti.
 #El usuario selecciona el botón Agregar.
+
+#Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+
+|}
+
+{|
+!Caso de Uso
+|FU_CU_03_8 (Declinar Contacto)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión en la aplicación.
+|-
+!Condición Final del Éxito
+|El usuario declino el contacto con exito.
+|-
+!Condición Final de Fallo
+|El usuario no logro buscar amigos por cercanía.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona el botón Declinar.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario ingresa a la aplicación.
+#El sistema despliega la página principal.
+#El usuario selecciona el botón del menú principal. 
+#El sistema despliega el menú principal.
+#El usuario selecciona la opción Amigos.
+#El sistema despliega la ventana Amigos.
+#El usuario selecciona el botón Cerca de ti.
+#El usuario selecciona el botón Declinar.
 
 #Fin del caso de uso.
 |-
