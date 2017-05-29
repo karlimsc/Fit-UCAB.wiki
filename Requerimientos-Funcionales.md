@@ -22,13 +22,17 @@ A continuación se describen los requerimientos Funcionales, divididos por Módu
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:-----------------:|:-----------------------:|:-----------------:|
-| FU_RF_03_01 | El sistema deberá permitir consultar la lista de amigos |Alta|
-| FU_RF_03_02 | El sistema deberá permitir agregar amigos |Alta|
+| FU_RF_03_01 | El sistema deberá permitir agregar amigos |Alta|
+| FU_RF_03_02 | El sistema deberá permitir enviar invitación para descargar la aplicación |Alta|
 | FU_RF_03_03 | El sistema deberá permitir eliminar amigos |Alta|
-| FU_RF_03_04 | El sistema deberá permitir listar amigos con y sin la aplicación |Alta|
-| FU_RF_03_05 | El sistema deberá permitir enviar invitación para descargar la aplicación  |Baja|
-| FU_RF_03_06 | El sistema deberá permitir buscar amigos y contactos |Alta|
-| FU_RF_03_07 | El sistema deberá permitir buscar amigos por cercanía |Alta|
+| FU_RF_03_04 | El sistema deberá permitir Listar amigos y Listar peticiones de amistad |Alta|
+| FU_RF_03_05 | El sistema deberá permitir Listar contactos con y sin la aplicación  |Baja|
+| FU_RF_03_06 | El sistema deberá permitir buscar amigos por cercanía |Alta|
+| FU_RF_03_07 | El sistema deberá permitir Agregar Contacto |Alta|
+| FU_RF_03_08 | El sistema deberá permitir Declinar Contacto |Alta|
+| FU_RF_03_09 | El sistema deberá permitir Bloquear amigo |Alta|
+| FU_RF_03_10 | El sistema deberá permitir Aceptar petición |Alta|
+| FU_RF_03_11 | El sistema deberá permitir Declinar petición |Alta|
 
 #### Módulo 4 
 
