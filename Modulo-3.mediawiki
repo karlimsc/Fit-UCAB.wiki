@@ -85,7 +85,7 @@
 #El sistema despliega la ventana Amigos.
 #El usuario selecciona la opción Libreta.
 #El sistema muestra los amigos con y sin la aplicación.
-#El usuario selecciona el botón Enviar Invitación.
+#El usuario selecciona el botón Invitar.
 #Fin del caso de uso.
 |-
 !colspan="2"|Extensiones
@@ -155,7 +155,7 @@
 
 {|
 !Caso de Uso
-|FU_CU_03_4 (Listar amigos)
+|FU_CU_03_4 (Listar amigos y Listar peticiones de amistad)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -165,10 +165,10 @@
 # Iniciar Sesión en la aplicación.
 |-
 !Condición Final del Éxito
-|El usuario visualiza a sus amigos.
+|El usuario visualiza a sus amigos y a sus peticiones.
 |-
 !Condición Final de Fallo
-|El usuario no logro visualizar a sus amigos.
+|El usuario no logro visualizar a sus amigosy a sus peticiones.
 |-
 !Actor Primario
 |*Usuario.
@@ -380,6 +380,147 @@
 #El usuario selecciona el botón Cerca de ti.
 #El usuario selecciona el botón Declinar.
 
+#Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+
+|}
+{|
+!Caso de Uso
+|FU_CU_03_9 (Bloquear amigo)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión en la aplicación.
+|-
+!Condición Final del Éxito
+|El usuario bloquea a su amigo.
+|-
+!Condición Final de Fallo
+|El usuario no logro visualizar a sus amigos y a sus peticiones.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona al amigo a bloquear.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario ingresa a la aplicación.
+#El sistema despliega la página principal.
+#El usuario selecciona el botón del menú principal. 
+#El sistema despliega el menú principal.
+#El usuario selecciona la opción Amigos.
+#El usuario selecciona al amigo.
+#El usuario bloquea al amigo.
+#Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+
+|}
+{|
+!Caso de Uso
+|FU_CU_03_10 (Aceptar petición)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión en la aplicación.
+|-
+!Condición Final del Éxito
+|El usuario acepta a su amigo.
+|-
+!Condición Final de Fallo
+|El usuario no logro visualizar a sus amigos y a sus peticiones.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona al amigo a aceptar.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario ingresa a la aplicación.
+#El sistema despliega la página principal.
+#El usuario selecciona el botón del menú principal. 
+#El sistema despliega el menú principal.
+#El usuario selecciona la opción Amigos.
+#El usuario selecciona al amigo.
+#El usuario acepta al amigo.
+#Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción regresar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+
+|}
+{|
+!Caso de Uso
+|FU_CU_03_11 (Declinar petición)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Instalar la aplicación.
+# Iniciar Sesión en la aplicación.
+|-
+!Condición Final del Éxito
+|El usuario declina a su amigo.
+|-
+!Condición Final de Fallo
+|El usuario no logro visualizar a sus amigos y a sus peticiones.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona al amigo a declinar.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario ingresa a la aplicación.
+#El sistema despliega la página principal.
+#El usuario selecciona el botón del menú principal. 
+#El sistema despliega el menú principal.
+#El usuario selecciona la opción Amigos.
+#El usuario selecciona al amigo.
+#El usuario declina al amigo.
 #Fin del caso de uso.
 |-
 !colspan="2"|Extensiones
