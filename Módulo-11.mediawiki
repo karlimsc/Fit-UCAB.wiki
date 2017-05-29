@@ -140,104 +140,14 @@
 
 
 
-{|
-!Caso de Uso
-|FU_CU_11_4 Compartir el seguimiento de calorías
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-# Conexión de Red.
-# Instalar la aplicación.
-# Iniciar Sesión. 
-# Registro de calorías.
-|-
-!Condición Final del Éxito
-| El usuario comparte su historial de calorías.
-|-
-!Condición Final de Fallo
-|El usuario no comparte su historial de calorías.
-|-
-!Actor Primario
-|*Usuario.
-|-
-!Disparador
-|El usuario presiona el icono de compartir.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El usuario selecciona la opción  "Seguimiento de calorías" en el menú.
-#La aplicación muestra el gráfico del historial con la relación de sus calorías.
-#El usuario presiona el icono de compartir.
-#La aplicación muestra una lista de contactos.
-#El usuario escoge con quien/es desea compartir el historial.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#El usuario selecciona la opción cancelar.
-|-
-!colspan="2"|Planificación
-|-
-|colspan="2"|
-#Prioridad: 
-#Fecha: 
 
-|}
+
 
 
 
 {|
 !Caso de Uso
-|FU_CU_11_5 Compartir alimento
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-# Conexión de Red.
-# Instalar la aplicación.
-# Iniciar Sesión.
-# Registro de algún alimento nuevo.
-|-
-!Condición Final del Éxito
-| El usuario comparte el alimento.
-|-
-!Condición Final de Fallo
-|El usuario no comparte el alimento
-|-
-!Actor Primario
-|*Usuario.
-|-
-!Disparador
-|El usuario presiona el de icono de compartir.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El usuario presiona la opción "Alimentos".
-#El usuario busca el alimento agregado.
-#El usuario presiona el icono de compartir.
-#La aplicación muestra una lista de contactos.
-#El usuario selecciona con quien/es desea compartir el alimento.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#El usuario selecciona la opción cancelar.
-#Si el usuario no tiene ningún alimento registrado, puede registrar uno nuevo(FU_CU_11_2).
-|-
-!colspan="2"|Planificación
-|-
-|colspan="2"|
-#Prioridad: 
-#Fecha: 
-
-|}
-
-{|
-!Caso de Uso
-|FU_CU_11_6 Editar alimento
+|FU_CU_11_4 Editar alimento
 |-
 !colspan="2"|Precondiciones
 |-
@@ -285,7 +195,7 @@
 
 {|
 !Caso de Uso
-|FU_CU_11_7 Sugerencia de comida.
+|FU_CU_11_5 Sugerencia de comida.
 |-
 !colspan="2"|Precondiciones
 |-
@@ -333,7 +243,7 @@
 
 {|
 !Caso de Uso
-|FU_CU_11_8 Modificar comida.
+|FU_CU_11_6 Modificar comida.
 |-
 !colspan="2"|Precondiciones
 |-
