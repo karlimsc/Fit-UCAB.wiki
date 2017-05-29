@@ -1,1 +1,1 @@
-![](https://preview.ibb.co/jqAQfv/Diagrama_Usos_Ultimo.png)
+![](https://preview.ibb.co/nJhrna/Diagrama_Usosyaultimotulitto.png)
