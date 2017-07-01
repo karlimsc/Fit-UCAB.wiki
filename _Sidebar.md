@@ -22,7 +22,7 @@
 
 ## Documento DAS
 
-* [Representación Arquitectónica]
+* [Representación Arquitectónica](https://github.com/karlimsc/Fit-UCAB/wiki/Representaci%C3%B3n-Arquitect%C3%B3nica)
 * [Metas de la Arquitectura y Restricciones]
 * [Vista Lógica]
 * [Vista de Casos de Uso]
