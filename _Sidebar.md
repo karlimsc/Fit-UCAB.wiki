@@ -30,7 +30,7 @@
 * [Diagramas de Casos de Uso]
    +
 * [Vista de Seguridad](https://github.com/karlimsc/Fit-UCAB/wiki/Vista-de-Seguridad)
-* [Vista de Implementación]
+* [Vista de Implementación] (https://github.com/karlimsc/Fit-UCAB/wiki/Vista-de-Implementaci%C3%B3n)
 * [Calidad]
 * [Diagrama ER]
 * [Diagrama de Clases]
