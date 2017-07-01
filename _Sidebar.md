@@ -29,7 +29,7 @@
    +
 * [Diagramas de Casos de Uso]
    +
-* [Vista de Seguridad]
+* [Vista de Seguridad](https://github.com/karlimsc/Fit-UCAB/wiki/Vista-de-Seguridad)
 * [Vista de Implementación]
 * [Calidad]
 * [Diagrama ER]
